@@ -16,6 +16,8 @@ Python 3.12에서 `python -m pip install -r requirements-report.txt`를 사용�
 
 프로젝트 루트에서 활성 `SKILL.md`와 네 참조 문서를 읽고 위 `results/` 실행의 context와 manifest를 사용합니다. 새 근거 폴더가 필요할 때 확인된 명령은 `python -m synthesis_pipeline prepare-report --target vortioxetine`이며 새 `results/<run_id>/`를 만듭니다. 확정 실행을 재사용할 때는 필요하지 않습니다.
 
+OpenCode에서 저장소 루트를 작업 디렉터리로 연 뒤 `/skill` 명령을 실행하고 목록에서 `synthesis-report`를 선택합니다. 등록용 사본은 `.opencode/skills/synthesis-report/`에 있으며 원본 `skill/synthesis-report/`의 전체 파일과 바이트 단위로 일치합니다. 이어서 새 독립 대화에서 아래 최소 요청을 입력합니다.
+
 OpenCode의 프로젝트 `.opencode/opencode.json`은 `upstage/solar-pro4`, context 524288, output 131072, `options.reasoningEffort=max`를 요청합니다. 사용자별 Solar API 인증은 OpenCode에 별도로 설정하며 저장소에 넣지 않습니다. 서버에서 실제 적용된 설정은 실행 응답으로 확인합니다. 새 독립 세션에서 Skill을 지정하고 최소 요청을 입력합니다.
 
 > 보티옥세틴 유리염기의 AI 기반 유기합성 분석 보고서를 작성해 줘.
