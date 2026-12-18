@@ -17,7 +17,7 @@
 
 ## 폴더와 환경
 
-- `skill/synthesis-report/`: 활성 Skill `2.1.2-final-analysis-contract`와 참조 문서 4개. 동일 파일의 개정 스냅샷은 `skill/snapshots/2.1.2-final-analysis-contract/`에 있습니다.
+- `skill/synthesis-report/`: 활성 Skill `2.1.3-execution-contract`와 참조 문서 4개. 동일 파일의 개정 스냅샷은 `skill/snapshots/2.1.2-final-analysis-contract/`에 있습니다.
 - `synthesis_pipeline/`, `tools/`, `config/`, `.opencode/`: 검증·문서 생성 코드와 대상·Solar 설정.
 - `data/vortioxetine/`: 저장된 모델 결과·실패 기록, MOPAC·EPI Suite·Discovery Studio 근거, RDKit 구조 이미지와 문헌 수율·출처.
 - `results/20261218T114321Z_1a82a0d39d63/`: 확정 실행의 `run_manifest.json`, `report_context.json`, 근거와 그림 전체.
