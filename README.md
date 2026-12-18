@@ -13,8 +13,7 @@
 
 # 재현 안내
 
-이 프로젝트는 보티옥세틴 유리염기(CID 9966051)의 AI 합성 경로·조건과 MOPAC, EPI Suite, Discovery Studio 근거를 검토합니다. 확정 제출본은 Solar Pro4 max가 작성한 `report/20261218T114321Z_1a82a0d39d63/`입니다. ChatGPT 교정본은 제출본이 아닙니다.
-
+이 프로젝트는 보티옥세틴 유리염기(CID 9966051)의 AI 합성 경로·조건과 MOPAC, EPI Suite, Discovery Studio 근거를 검토합니다. 확정 제출본은 Solar Pro4 max가 작성한 `report/20261218T114321Z_1a82a0d39d63/`입니다.
 ## 폴더와 환경
 
 - `skill/synthesis-report/`: 활성 Skill `2.1.3-execution-contract`와 참조 문서 4개. 동일 파일의 개정 스냅샷은 `skill/snapshots/2.1.2-final-analysis-contract/`에 있습니다.
