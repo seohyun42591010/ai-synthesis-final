@@ -1,0 +1,778 @@
+{
+  "route_id": "az-1",
+  "step_id": "az-1-s1",
+  "status": "external_geometry_analysis_complete_user_images_verified",
+  "method": {
+    "embedding": "ETKDGv3",
+    "seed": 9966051,
+    "optimization": "MMFF94 converged maxIters=1000",
+    "conformers_each": 1,
+    "radii_angstrom": {
+      "H": 1.2,
+      "C": 1.7,
+      "N": 1.55,
+      "S": 1.8
+    },
+    "radii_source": "Bondi convention",
+    "sasa_method": "Shrake-Rupley style Fibonacci sampling, 2048 points on center atom, probe 1.4 A; all other explicit atoms included",
+    "radial_method": "same 2048 directions; 25 distances from 5 A to center radius + 1.4 A; exclude center only; obstruction if probe center inside another atom radius + 1.4 A"
+  },
+  "materials": [
+    {
+      "species": "thiol",
+      "smiles": "Cc1ccc(S)c(C)c1",
+      "sdf": "thiol.sdf",
+      "reaction_map": 6,
+      "sdf_atom_1based": 6,
+      "rdkit_index_0based": 5,
+      "neighbors_1based": [
+        5,
+        15
+      ],
+      "center_sasa_angstrom2": 50.328314310508496,
+      "exposed_fraction": 0.39111328125,
+      "radial_unblocked_fraction": 0.39111328125,
+      "atoms_within_4_angstrom": 8,
+      "nearest_atoms": [
+        {
+          "atom_1based": 15,
+          "element": "H",
+          "distance_angstrom": 1.3405697658103306,
+          "directly_bonded": true
+        },
+        {
+          "atom_1based": 5,
+          "element": "C",
+          "distance_angstrom": 1.7871296349638683,
+          "directly_bonded": true
+        },
+        {
+          "atom_1based": 4,
+          "element": "C",
+          "distance_angstrom": 2.7321235543072624,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 7,
+          "element": "C",
+          "distance_angstrom": 2.810770447746481,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 14,
+          "element": "H",
+          "distance_angstrom": 2.8499795957155882,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 16,
+          "element": "H",
+          "distance_angstrom": 3.088516391242589,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 17,
+          "element": "H",
+          "distance_angstrom": 3.1420211506316624,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 8,
+          "element": "C",
+          "distance_angstrom": 3.1880838886321197,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 3,
+          "element": "C",
+          "distance_angstrom": 4.048949930474681,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 9,
+          "element": "C",
+          "distance_angstrom": 4.100053991634639,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 18,
+          "element": "H",
+          "distance_angstrom": 4.277633071246711,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 2,
+          "element": "C",
+          "distance_angstrom": 4.601504675265622,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 13,
+          "element": "H",
+          "distance_angstrom": 4.8792565321713255,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 19,
+          "element": "H",
+          "distance_angstrom": 4.972223694461958,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 1,
+          "element": "C",
+          "distance_angstrom": 6.101054794068064,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 11,
+          "element": "H",
+          "distance_angstrom": 6.53674205911291,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 12,
+          "element": "H",
+          "distance_angstrom": 6.57030159510519,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 10,
+          "element": "H",
+          "distance_angstrom": 6.592748484176877,
+          "directly_bonded": false
+        }
+      ],
+      "atom_table": [
+        {
+          "sdf_1based": 1,
+          "element": "C",
+          "neighbors_1based": [
+            2,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "sdf_1based": 2,
+          "element": "C",
+          "neighbors_1based": [
+            1,
+            3,
+            9
+          ]
+        },
+        {
+          "sdf_1based": 3,
+          "element": "C",
+          "neighbors_1based": [
+            2,
+            4,
+            13
+          ]
+        },
+        {
+          "sdf_1based": 4,
+          "element": "C",
+          "neighbors_1based": [
+            3,
+            5,
+            14
+          ]
+        },
+        {
+          "sdf_1based": 5,
+          "element": "C",
+          "neighbors_1based": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "sdf_1based": 6,
+          "element": "S",
+          "neighbors_1based": [
+            5,
+            15
+          ]
+        },
+        {
+          "sdf_1based": 7,
+          "element": "C",
+          "neighbors_1based": [
+            5,
+            8,
+            9
+          ]
+        },
+        {
+          "sdf_1based": 8,
+          "element": "C",
+          "neighbors_1based": [
+            7,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "sdf_1based": 9,
+          "element": "C",
+          "neighbors_1based": [
+            7,
+            2,
+            19
+          ]
+        },
+        {
+          "sdf_1based": 10,
+          "element": "H",
+          "neighbors_1based": [
+            1
+          ]
+        },
+        {
+          "sdf_1based": 11,
+          "element": "H",
+          "neighbors_1based": [
+            1
+          ]
+        },
+        {
+          "sdf_1based": 12,
+          "element": "H",
+          "neighbors_1based": [
+            1
+          ]
+        },
+        {
+          "sdf_1based": 13,
+          "element": "H",
+          "neighbors_1based": [
+            3
+          ]
+        },
+        {
+          "sdf_1based": 14,
+          "element": "H",
+          "neighbors_1based": [
+            4
+          ]
+        },
+        {
+          "sdf_1based": 15,
+          "element": "H",
+          "neighbors_1based": [
+            6
+          ]
+        },
+        {
+          "sdf_1based": 16,
+          "element": "H",
+          "neighbors_1based": [
+            8
+          ]
+        },
+        {
+          "sdf_1based": 17,
+          "element": "H",
+          "neighbors_1based": [
+            8
+          ]
+        },
+        {
+          "sdf_1based": 18,
+          "element": "H",
+          "neighbors_1based": [
+            8
+          ]
+        },
+        {
+          "sdf_1based": 19,
+          "element": "H",
+          "neighbors_1based": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "species": "aniline",
+      "smiles": "Nc1ccccc1N1CCNCC1",
+      "sdf": "aniline.sdf",
+      "reaction_map": 7,
+      "sdf_atom_1based": 2,
+      "rdkit_index_0based": 1,
+      "neighbors_1based": [
+        1,
+        3,
+        7
+      ],
+      "center_sasa_angstrom2": 4.540399054446951,
+      "exposed_fraction": 0.03759765625,
+      "radial_unblocked_fraction": 0.03759765625,
+      "atoms_within_4_angstrom": 18,
+      "nearest_atoms": [
+        {
+          "atom_1based": 3,
+          "element": "C",
+          "distance_angstrom": 1.4001627559181569,
+          "directly_bonded": true
+        },
+        {
+          "atom_1based": 1,
+          "element": "N",
+          "distance_angstrom": 1.417101832616395,
+          "directly_bonded": true
+        },
+        {
+          "atom_1based": 7,
+          "element": "C",
+          "distance_angstrom": 1.4222448892397919,
+          "directly_bonded": true
+        },
+        {
+          "atom_1based": 14,
+          "element": "H",
+          "distance_angstrom": 1.9825228741068655,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 15,
+          "element": "H",
+          "distance_angstrom": 2.032516289162988,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 16,
+          "element": "H",
+          "distance_angstrom": 2.160613891692104,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 6,
+          "element": "C",
+          "distance_angstrom": 2.416010222553552,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 4,
+          "element": "C",
+          "distance_angstrom": 2.4233046279967905,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 8,
+          "element": "N",
+          "distance_angstrom": 2.448583101320713,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 5,
+          "element": "C",
+          "distance_angstrom": 2.790377803144622,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 21,
+          "element": "H",
+          "distance_angstrom": 2.8722524697849554,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 9,
+          "element": "C",
+          "distance_angstrom": 3.0758928176700793,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 20,
+          "element": "H",
+          "distance_angstrom": 3.3717822972638674,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 17,
+          "element": "H",
+          "distance_angstrom": 3.4072466806232184,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 19,
+          "element": "H",
+          "distance_angstrom": 3.4151262598616747,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 13,
+          "element": "C",
+          "distance_angstrom": 3.7407257975822406,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 18,
+          "element": "H",
+          "distance_angstrom": 3.8771720230056372,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 28,
+          "element": "H",
+          "distance_angstrom": 3.916038110487618,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 27,
+          "element": "H",
+          "distance_angstrom": 4.203590203941774,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 10,
+          "element": "C",
+          "distance_angstrom": 4.520958515359193,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 23,
+          "element": "H",
+          "distance_angstrom": 4.702718393632359,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 12,
+          "element": "C",
+          "distance_angstrom": 4.882851551546046,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 25,
+          "element": "H",
+          "distance_angstrom": 4.892728552469083,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 22,
+          "element": "H",
+          "distance_angstrom": 5.1785232253132705,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 11,
+          "element": "N",
+          "distance_angstrom": 5.34923018083375,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 26,
+          "element": "H",
+          "distance_angstrom": 5.800200182236861,
+          "directly_bonded": false
+        },
+        {
+          "atom_1based": 24,
+          "element": "H",
+          "distance_angstrom": 6.129896320618012,
+          "directly_bonded": false
+        }
+      ],
+      "atom_table": [
+        {
+          "sdf_1based": 1,
+          "element": "N",
+          "neighbors_1based": [
+            2,
+            14,
+            15
+          ]
+        },
+        {
+          "sdf_1based": 2,
+          "element": "C",
+          "neighbors_1based": [
+            1,
+            3,
+            7
+          ]
+        },
+        {
+          "sdf_1based": 3,
+          "element": "C",
+          "neighbors_1based": [
+            2,
+            4,
+            16
+          ]
+        },
+        {
+          "sdf_1based": 4,
+          "element": "C",
+          "neighbors_1based": [
+            3,
+            5,
+            17
+          ]
+        },
+        {
+          "sdf_1based": 5,
+          "element": "C",
+          "neighbors_1based": [
+            4,
+            6,
+            18
+          ]
+        },
+        {
+          "sdf_1based": 6,
+          "element": "C",
+          "neighbors_1based": [
+            5,
+            7,
+            19
+          ]
+        },
+        {
+          "sdf_1based": 7,
+          "element": "C",
+          "neighbors_1based": [
+            6,
+            8,
+            2
+          ]
+        },
+        {
+          "sdf_1based": 8,
+          "element": "N",
+          "neighbors_1based": [
+            7,
+            9,
+            13
+          ]
+        },
+        {
+          "sdf_1based": 9,
+          "element": "C",
+          "neighbors_1based": [
+            8,
+            10,
+            20,
+            21
+          ]
+        },
+        {
+          "sdf_1based": 10,
+          "element": "C",
+          "neighbors_1based": [
+            9,
+            11,
+            22,
+            23
+          ]
+        },
+        {
+          "sdf_1based": 11,
+          "element": "N",
+          "neighbors_1based": [
+            10,
+            12,
+            24
+          ]
+        },
+        {
+          "sdf_1based": 12,
+          "element": "C",
+          "neighbors_1based": [
+            11,
+            13,
+            25,
+            26
+          ]
+        },
+        {
+          "sdf_1based": 13,
+          "element": "C",
+          "neighbors_1based": [
+            12,
+            8,
+            27,
+            28
+          ]
+        },
+        {
+          "sdf_1based": 14,
+          "element": "H",
+          "neighbors_1based": [
+            1
+          ]
+        },
+        {
+          "sdf_1based": 15,
+          "element": "H",
+          "neighbors_1based": [
+            1
+          ]
+        },
+        {
+          "sdf_1based": 16,
+          "element": "H",
+          "neighbors_1based": [
+            3
+          ]
+        },
+        {
+          "sdf_1based": 17,
+          "element": "H",
+          "neighbors_1based": [
+            4
+          ]
+        },
+        {
+          "sdf_1based": 18,
+          "element": "H",
+          "neighbors_1based": [
+            5
+          ]
+        },
+        {
+          "sdf_1based": 19,
+          "element": "H",
+          "neighbors_1based": [
+            6
+          ]
+        },
+        {
+          "sdf_1based": 20,
+          "element": "H",
+          "neighbors_1based": [
+            9
+          ]
+        },
+        {
+          "sdf_1based": 21,
+          "element": "H",
+          "neighbors_1based": [
+            9
+          ]
+        },
+        {
+          "sdf_1based": 22,
+          "element": "H",
+          "neighbors_1based": [
+            10
+          ]
+        },
+        {
+          "sdf_1based": 23,
+          "element": "H",
+          "neighbors_1based": [
+            10
+          ]
+        },
+        {
+          "sdf_1based": 24,
+          "element": "H",
+          "neighbors_1based": [
+            11
+          ]
+        },
+        {
+          "sdf_1based": 25,
+          "element": "H",
+          "neighbors_1based": [
+            12
+          ]
+        },
+        {
+          "sdf_1based": 26,
+          "element": "H",
+          "neighbors_1based": [
+            12
+          ]
+        },
+        {
+          "sdf_1based": 27,
+          "element": "H",
+          "neighbors_1based": [
+            13
+          ]
+        },
+        {
+          "sdf_1based": 28,
+          "element": "H",
+          "neighbors_1based": [
+            13
+          ]
+        }
+      ]
+    }
+  ],
+  "discovery_studio": {
+    "direct_visualization_completed": true,
+    "images_status": "user_generated_images_present_opened_and_verified",
+    "verification_scope": "Four supplied PNGs decoded successfully and visually show the expected reactant structures and display modes. Atom ID labels are not visible; atom correspondence is inferred from the highlighted/element-colored center position and SDF connectivity, not an independently legible DS atom number.",
+    "center_correspondence": {
+      "thiol": {
+        "sdf_atom_1based": 6,
+        "rdkit_index_0based": 5,
+        "reaction_map": 6,
+        "element": "S",
+        "connectivity": "S6 bonded to aromatic C5 and explicit H15",
+        "image_color_interpretation": "Yellow/gold sphere is consistent with sulfur element coloring; it is not treated as proof of selection highlight."
+      },
+      "aniline": {
+        "sdf_atom_1based": 2,
+        "rdkit_index_0based": 1,
+        "reaction_map": 7,
+        "element": "C",
+        "connectivity": "C2 bonded to exocyclic amino N1 and aromatic C3/C7",
+        "image_color_interpretation": "Yellow highlight is consistent with selection of the mapped aromatic carbon; atom ID itself is not legible in the supplied image."
+      }
+    },
+    "images": [
+      {
+        "path": "thiol_ball_and_stick.png",
+        "title": "2,4-디메틸벤젠티올의 반응 중심 — Ball and Stick",
+        "caption": "황 중심(SDF S6, 반응 매핑 S6)과 인접 방향족 탄소 및 메틸 치환기의 결합 배치.",
+        "purpose": "결합 연결과 황 주변 분자 골격의 시각적 확인",
+        "resolution_px": {"width": 938, "height": 555},
+        "sha256": "f198b396a1b09287451603583fbe50518a37cbc210dd36fa0b408df3df403a1b",
+        "center_atom_number_visibly_labeled": false
+      },
+      {
+        "path": "thiol_cpk.png",
+        "title": "2,4-디메틸벤젠티올의 반응 중심 — CPK",
+        "caption": "황 원소의 공간 점유와 인접 치환기 배치를 보여 주는 CPK 표현.",
+        "purpose": "반응 중심 주변의 공간 점유를 정성적으로 관찰",
+        "resolution_px": {"width": 938, "height": 555},
+        "sha256": "8e1408dd8a94e290cba811cbd52b14995d9ce10eb12dbf5a19d2c9040ffd7c39",
+        "center_atom_number_visibly_labeled": false
+      },
+      {
+        "path": "aniline_ball_and_stick.png",
+        "title": "2-(피페라진-1-일)아닐린의 반응 중심 — Ball and Stick",
+        "caption": "고리 밖 NH₂가 결합한 방향족 탄소(SDF C2, 반응 매핑 C7)의 결합 환경과 피페라진 고리 배치.",
+        "purpose": "반응 중심 탄소의 연결 관계와 주변 골격 확인",
+        "resolution_px": {"width": 1500, "height": 555},
+        "sha256": "c45595ba311acef2832aaf472667ec9531143fe688eb106f204c211bc36ef3f5",
+        "center_atom_number_visibly_labeled": false
+      },
+      {
+        "path": "aniline_cpk.png",
+        "title": "2-(피페라진-1-일)아닐린의 반응 중심 — CPK",
+        "caption": "선택 강조된 반응 중심 탄소 주변에서 방향족 고리와 피페라진 치환기가 차지하는 공간을 나타낸 CPK 표현.",
+        "purpose": "탄소 반응 중심의 공간적 가려짐을 정성적으로 관찰",
+        "resolution_px": {"width": 1500, "height": 555},
+        "sha256": "b3aeae191825963b539897602c451afd02affe6db0194361a1fa63149f170ad4",
+        "center_atom_number_visibly_labeled": false
+      }
+    ]
+  },
+  "limitations": [
+    "single conformer; no statistical conformer sampling",
+    "probe is spherical water-size geometric proxy, not the actual attacking reactant",
+    "no reaction complex, solvent, activated intermediate or transition state; no mechanism, rate, barrier or yield conclusion",
+    "carbon center bonded to NH2: exposure does not establish displacement feasibility"
+  ]
+}

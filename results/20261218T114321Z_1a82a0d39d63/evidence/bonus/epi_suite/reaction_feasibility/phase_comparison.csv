@@ -1,0 +1,10 @@
+material,temperature_rank,temperature_c,melting_point_c,boiling_point_c,pressure_assumption,phase_screening
+"2,4-dimethylbenzenethiol",1,42.124841,3.643890,216.252167,"approximately 1 atm",liquid
+"2,4-dimethylbenzenethiol",2,25.479730,3.643890,216.252167,"approximately 1 atm",liquid
+"2,4-dimethylbenzenethiol",3,32.068781,3.643890,216.252167,"approximately 1 atm",liquid
+2-(piperazin-1-yl)aniline,1,42.124841,117.968216,326.858795,approximately 1 atm,solid
+2-(piperazin-1-yl)aniline,2,25.479730,117.968216,326.858795,approximately 1 atm,solid
+2-(piperazin-1-yl)aniline,3,32.068781,117.968216,326.858795,approximately 1 atm,solid
+vortioxetine free base,1,42.124841,174.640945,425.925812,approximately 1 atm,solid
+vortioxetine free base,2,25.479730,174.640945,425.925812,approximately 1 atm,solid
+vortioxetine free base,3,32.068781,174.640945,425.925812,approximately 1 atm,solid

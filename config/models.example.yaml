@@ -1,0 +1,33 @@
+aizynthfinder:
+  repo_url: https://github.com/MolecularAI/aizynthfinder
+  role: route
+  conda_env: aizynth-course
+  root_env: AIZYNTH_ROOT
+  python_env: AIZYNTH_PYTHON
+  config: data/vortioxetine/raw/aizynthfinder/config-vortioxetine-test.yml
+synthex:
+  repo_url: https://github.com/schwallergroup/synthex/tree/submission
+  role: route
+  root_env: SYNTHEX_ROOT
+  executable_env: SYNTHEX_CLI
+  config: configs/synthex.solar.yml
+askcos:
+  repo_url: https://gitlab.com/mlpds_mit/askcosv2/context_recommender
+  role: condition
+  endpoint_env: ASKCOS_ENDPOINT
+  top_k: 3
+parrot:
+  repo_url: https://github.com/wangxr0526/Parrot
+  role: condition
+  root_env: PARROT_ROOT
+  top_k: 3
+yieldbert:
+  repo_url: https://github.com/rxn4chemistry/rxn_yields
+  role: yield
+  checkpoint_env: YIELDBERT_CHECKPOINT
+  training_class: Buchwald-Hartwig
+drfp_regression:
+  repo_url: https://github.com/reymond-group/drfp
+  role: yield
+  regressor_env: DRFP_REGRESSOR
+  training_class: null

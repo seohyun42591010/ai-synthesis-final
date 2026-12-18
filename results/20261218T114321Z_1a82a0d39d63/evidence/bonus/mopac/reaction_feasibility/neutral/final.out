@@ -1,0 +1,356 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.5                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 1)              Thu Dec 17 19:42:28 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  SINGLET    - SPIN STATE DEFINED AS A SINGLET
+ *
+ *
+ *
+ *                 CHARGE ON SYSTEM = 0
+ *
+ *
+ *
+ *  EPS=78.4   - USE ANDREAS KLAMT'S COSMO IMPLICIT SOLVATION MODEL
+ *  LET        - OVERRIDE SOME SAFETY CHECKS
+ *  XYZ        - CARTESIAN COORDINATE SYSTEM TO BE USED
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  DDMIN=     - MINIMUM TRUST RADIUS  0.000 ANG/RAD
+ *  GNORM      - EXIT WHEN GRADIENT NORM DROPS BELOW 0.500
+ *  AUX        - OUTPUT AUXILIARY INFORMATION
+ *******************************************************************************
+PM7 XYZ CHARGE=0 SINGLET GNORM=0.5 LET DDMIN=0.0 AUX EPS=78.4
+ neutral
+ ETKDGv3 MMFF94 single conformer
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+ 
+     1       C         -2.61824147  *  -1.02091968  *  -0.65566513  *
+     2       C         -1.39132259  *  -0.26706589  *  -0.23510964  *
+     3       C         -1.45682192  *   1.10247798  *   0.02817642  *
+     4       C         -0.30616397  *   1.80573458  *   0.38899128  *
+     5       C          0.93101009  *   1.15573929  *   0.48110045  *
+     6       S          2.34836495  *   2.14239916  *   0.94092630  *
+     7       C          1.01546508  *  -0.22206036  *   0.21076217  *
+     8       C          2.31245220  *  -0.97974600  *   0.29687755  *
+     9       C         -0.15262156  *  -0.91658035  *  -0.15367572  *
+    10       H         -2.57347555  *  -2.06047876  *  -0.31431704  *
+    11       H         -2.70885278  *  -1.00928909  *  -1.74615516  *
+    12       H         -3.51941751  *  -0.57563084  *  -0.22109995  *
+    13       H         -2.40340531  *   1.63330003  *  -0.04326968  *
+    14       H         -0.38519245  *   2.87094302  *   0.59556932  *
+    15       H          3.07171362  *   1.86670194  *  -0.15355305  *
+    16       H          2.73755515  *  -0.90008610  *   1.30251719  *
+    17       H          3.02779287  *  -0.59773822  *  -0.43832052  *
+    18       H          2.16937503  *  -2.04592783  *   0.09003011  *
+    19       H         -0.09821387  *  -1.98177287  *  -0.37378491  *
+ 
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         C         -2.6182     -1.0209     -0.6557
+     2         C         -1.3913     -0.2671     -0.2351
+     3         C         -1.4568      1.1025      0.0282
+     4         C         -0.3062      1.8057      0.3890
+     5         C          0.9310      1.1557      0.4811
+     6         S          2.3484      2.1424      0.9409
+     7         C          1.0155     -0.2221      0.2108
+     8         C          2.3125     -0.9797      0.2969
+     9         C         -0.1526     -0.9166     -0.1537
+    10         H         -2.5735     -2.0605     -0.3143
+    11         H         -2.7089     -1.0093     -1.7462
+    12         H         -3.5194     -0.5756     -0.2211
+    13         H         -2.4034      1.6333     -0.0433
+    14         H         -0.3852      2.8709      0.5956
+    15         H          3.0717      1.8667     -0.1536
+    16         H          2.7376     -0.9001      1.3025
+    17         H          3.0278     -0.5977     -0.4383
+    18         H          2.1694     -2.0459      0.0900
+    19         H         -0.0982     -1.9818     -0.3738
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: C8 H10 S  =    19 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C1  
+
+
+ SINGLET STATE CALCULATION
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 24
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.016 TIME LEFT:  2.00D  GRAD.:    41.688 HEAT: -1.953630
+ CYCLE:     2 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   247.399 HEAT:  13.74267
+ CYCLE:     3 TIME:   0.016 TIME LEFT:  2.00D  GRAD.:   170.581 HEAT:  2.924622
+ CYCLE:     4 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   216.395 HEAT:  11.72847
+ CYCLE:     5 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   179.230 HEAT:  7.771730
+ CYCLE:     6 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   187.886 HEAT:  7.498240
+ CYCLE:     7 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   226.744 HEAT:  11.98367
+ CYCLE:     8 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   158.156 HEAT:  4.818204
+ CYCLE:     9 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   241.289 HEAT:  12.05779
+ CYCLE:    10 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   229.634 HEAT:  11.46161
+ CYCLE:    11 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   214.295 HEAT:  7.986829
+ CYCLE:    12 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   225.720 HEAT:  11.87153
+ CYCLE:    13 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   169.861 HEAT:  6.000859
+ CYCLE:    14 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   197.547 HEAT:  7.994952
+ CYCLE:    15 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   226.925 HEAT:  11.95040
+ CYCLE:    16 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   148.337 HEAT:  5.163277
+ CYCLE:    17 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   155.256 HEAT:  5.460968
+ CYCLE:    18 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   211.103 HEAT:  8.530778
+ CYCLE:    19 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   180.951 HEAT:  7.200174
+ CYCLE:    20 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   159.132 HEAT:  6.075639
+ CYCLE:    21 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   142.233 HEAT:  3.538630
+ CYCLE:    22 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    96.835 HEAT:-0.8499724E-01
+ CYCLE:    23 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   149.489 HEAT:  4.137682
+ CYCLE:    24 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    93.308 HEAT:-0.1143683
+ CYCLE:    25 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   160.309 HEAT:  6.708921
+ CYCLE:    26 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    52.254 HEAT: -2.246605
+ CYCLE:    27 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:   144.451 HEAT:  4.708493
+ CYCLE:    28 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    36.489 HEAT: -2.754719
+ CYCLE:    29 TIME:   0.016 TIME LEFT:  2.00D  GRAD.:   112.012 HEAT:  2.080318
+ CYCLE:    30 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    14.651 HEAT: -3.198367
+ CYCLE:    31 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    41.687 HEAT: -2.539072
+ CYCLE:    32 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    10.664 HEAT: -3.254753
+ CYCLE:    33 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    37.928 HEAT: -2.635479
+ CYCLE:    34 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     3.505 HEAT: -3.268872
+ CYCLE:    35 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     5.758 HEAT: -3.297665
+ CYCLE:    36 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     3.937 HEAT: -3.302186
+ CYCLE:    37 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     6.974 HEAT: -3.286213
+ CYCLE:    38 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     1.362 HEAT: -3.320386
+ CYCLE:    39 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     1.564 HEAT: -3.326674
+ CYCLE:    40 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     6.446 HEAT: -3.354133
+ CYCLE:    41 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    28.103 HEAT: -3.277521
+ CYCLE:    42 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     6.512 HEAT: -3.426235
+ CYCLE:    43 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     5.506 HEAT: -3.501934
+ CYCLE:    44 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    89.756 HEAT:  1.920170
+ CYCLE:    45 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     7.302 HEAT: -3.676581
+ CYCLE:    46 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     9.457 HEAT: -3.685526
+ CYCLE:    47 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     4.878 HEAT: -3.760022
+ CYCLE:    48 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     5.104 HEAT: -3.762469
+ CYCLE:    49 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     3.610 HEAT: -3.790446
+ CYCLE:    50 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     6.706 HEAT: -3.871673
+ CYCLE:    51 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     7.180 HEAT: -3.928695
+ CYCLE:    52 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     3.003 HEAT: -3.926763
+ CYCLE:    53 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     8.500 HEAT: -3.949117
+ CYCLE:    54 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     3.225 HEAT: -3.988157
+ CYCLE:    55 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     2.998 HEAT: -4.045869
+ CYCLE:    56 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    13.545 HEAT: -4.083284
+ CYCLE:    57 TIME:   0.023 TIME LEFT:  2.00D  GRAD.:     4.858 HEAT: -4.152604
+ CYCLE:    58 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     2.278 HEAT: -4.239978
+ CYCLE:    59 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     2.162 HEAT: -4.229432
+ CYCLE:    60 TIME:   0.016 TIME LEFT:  2.00D  GRAD.:     2.317 HEAT: -4.260184
+ CYCLE:    61 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     3.161 HEAT: -4.315563
+ CYCLE:    62 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     2.348 HEAT: -4.338349
+ CYCLE:    63 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     1.987 HEAT: -4.311516
+ CYCLE:    64 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     1.907 HEAT: -4.315026
+ CYCLE:    65 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     2.023 HEAT: -4.297740
+ CYCLE:    66 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     1.113 HEAT: -4.302481
+ CYCLE:    67 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     0.725 HEAT: -4.310170
+ CYCLE:    68 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     0.729 HEAT: -4.302856
+ CYCLE:    69 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     0.352 HEAT: -4.304147
+
+     GRADIENT =  0.35235 IS LESS THAN CUTOFF =  0.50000
+
+
+
+ -------------------------------------------------------------------------------
+ PM7 XYZ CHARGE=0 SINGLET GNORM=0.5 LET DDMIN=0.0 AUX EPS=78.4
+ neutral
+ ETKDGv3 MMFF94 single conformer
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v23.2.5 Windows
+                                                       Thu Dec 17 19:42:28 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =         -4.30415 KCAL/MOL =     -18.00856 KJ/MOL
+          VAN DER WAALS AREA      =        177.99 SQUARE ANGSTROMS
+
+
+
+          DIELECTRIC ENERGY       =         -0.48279 EV
+          COSMO AREA              =        177.99 SQUARE ANGSTROMS
+          COSMO VOLUME            =        179.80 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.35235          =       0.08084 PER ATOM
+          IONIZATION POTENTIAL    =          8.891488 EV
+          HOMO LUMO ENERGIES (EV) =         -8.891 -0.704
+          NO. OF FILLED LEVELS    =         24
+          MOLECULAR WEIGHT        =        138.2270         POINT GROUP:  C1  
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H    15    H    12     7.18298
+            H    18    H    14     5.47328
+            H    16    H    11     2.29174
+
+
+          SCF CALCULATIONS        =         71
+ 
+          WALL-CLOCK TIME         =      0.437 SECONDS
+          COMPUTATION TIME        =      0.422 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+ 
+     1       C         -2.60205849  *  -1.02225630  *  -0.61508520  *
+     2       C         -1.38178280  *  -0.26471282  *  -0.23008480  *
+     3       C         -1.46121936  *   1.10361015  *   0.05063329  *
+     4       C         -0.31403581  *   1.81307318  *   0.38153012  *
+     5       C          0.92211101  *   1.16424257  *   0.43621833  *
+     6       S          2.30278899  *   2.19947311  *   0.82131340  *
+     7       C          1.01550581  *  -0.20599855  *   0.17545933  *
+     8       C          2.30091303  *  -0.95143098  *   0.24019897  *
+     9       C         -0.14688442  *  -0.90779678  *  -0.16095409  *
+    10       H         -2.55924006  *  -2.07874108  *  -0.30964528  *
+    11       H         -2.73918827  *  -1.01754103  *  -1.70993910  *
+    12       H         -3.51979907  *  -0.59973804  *  -0.17968425  *
+    13       H         -2.42442588  *   1.61298070  *   0.00786754  *
+    14       H         -0.40433275  *   2.88213992  *   0.59525572  *
+    15       H          3.32259647  *   1.32298240  *   0.85955152  *
+    16       H          2.78299929  *  -0.88050259  *   1.22959822  *
+    17       H          3.02931982  *  -0.60163863  *  -0.51005492  *
+    18       H          2.17636003  *  -2.03058291  *   0.05167043  *
+    19       H         -0.08519927  *  -1.97684867  *  -0.37400462  *
+
+                             CARTESIAN COORDINATES
+
+   1    C       -2.602058489    -1.022256302    -0.615085199
+   2    C       -1.381782798    -0.264712819    -0.230084802
+   3    C       -1.461219357     1.103610151     0.050633292
+   4    C       -0.314035809     1.813073179     0.381530125
+   5    C        0.922111007     1.164242571     0.436218334
+   6    S        2.302788986     2.199473114     0.821313403
+   7    C        1.015505806    -0.205998550     0.175459335
+   8    C        2.300913030    -0.951430981     0.240198969
+   9    C       -0.146884418    -0.907796780    -0.160954090
+  10    H       -2.559240064    -2.078741084    -0.309645277
+  11    H       -2.739188266    -1.017541034    -1.709939105
+  12    H       -3.519799067    -0.599738045    -0.179684246
+  13    H       -2.424425881     1.612980697     0.007867544
+  14    H       -0.404332748     2.882139919     0.595255721
+  15    H        3.322596468     1.322982396     0.859551520
+  16    H        2.782999287    -0.880502593     1.229598217
+  17    H        3.029319819    -0.601638630    -0.510054915
+  18    H        2.176360035    -2.030582910     0.051670434
+  19    H       -0.085199266    -1.976848669    -0.374004618
+
+
+           Empirical Formula: C8 H10 S  =    19 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C1  
+
+
+                  EIGENVALUES  
+ -31.15266 -28.59834 -27.23621 -26.18555 -24.00531 -22.62706 -21.10101 -19.48713
+ -16.78332 -16.48654 -15.17416 -15.12666 -14.31688 -14.25535 -13.97591 -13.58791
+ -13.01978 -12.88892 -12.29448 -12.03307 -11.39093 -10.63331  -9.93495  -8.89149
+  -0.70396  -0.37840  -0.29594  -0.06023   0.11107   0.25019   0.49219   1.85227
+   2.21750   3.46164   3.83948   3.89580   4.34013   4.64569   4.71225   4.91329
+   4.99218   5.60965   5.63106   5.63662   5.68816   5.69891   5.77832   6.06903
+   6.19465   6.85122   6.86841
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       d-Pop       
+    1          C          -0.472676        4.4727     1.05074     3.42193
+    2          C           0.072433        3.9276     1.07214     2.85543
+    3          C          -0.218705        4.2187     1.08463     3.13407
+    4          C          -0.135967        4.1360     1.08590     3.05007
+    5          C          -0.159328        4.1593     1.07979     3.07954
+    6          S          -0.248618        6.2486     1.86967     4.22649     0.15246
+    7          C           0.065296        3.9347     1.06938     2.86533
+    8          C          -0.487536        4.4875     1.05154     3.43599
+    9          C          -0.238857        4.2389     1.08840     3.15046
+   10          H           0.170830        0.8292     0.82917
+   11          H           0.176716        0.8233     0.82328
+   12          H           0.170236        0.8298     0.82976
+   13          H           0.174383        0.8256     0.82562
+   14          H           0.171205        0.8288     0.82879
+   15          H           0.243468        0.7565     0.75653
+   16          H           0.182047        0.8180     0.81795
+   17          H           0.181337        0.8187     0.81866
+   18          H           0.176047        0.8240     0.82395
+   19          H           0.177692        0.8223     0.82231
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -0.131    -2.917    -0.619     2.985
+ HYBRID        -0.179    -0.525    -0.130     0.570
+ SUM           -0.310    -3.442    -0.749     3.536
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz      x^2-y^2     xz        z^2       yz        xy
+    1  C   1.05074   1.08094   1.15642   1.18458
+    2  C   1.07214   0.96895   0.96810   0.91838
+    3  C   1.08463   1.07002   1.01437   1.04968
+    4  C   1.08590   0.97381   1.08548   0.99078
+    5  C   1.07979   0.97261   0.99234   1.11459
+    6  S   1.86967   1.02866   1.28294   1.91489   0.00637   0.01769   0.04425   0.00541   0.07874
+    7  C   1.06938   0.97956   0.95233   0.93344
+    8  C   1.05154   1.07126   1.16512   1.19961
+    9  C   1.08840   0.98572   1.10188   1.06286
+   10  H   0.82917
+   11  H   0.82328
+   12  H   0.82976
+   13  H   0.82562
+   14  H   0.82879
+   15  H   0.75653
+   16  H   0.81795
+   17  H   0.81866
+   18  H   0.82395
+   19  H   0.82231
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.45 SECONDS
+
+ == MOPAC DONE ==

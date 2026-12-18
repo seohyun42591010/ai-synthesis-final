@@ -1,0 +1,52 @@
+{
+  "started": "2026-12-16T10:47:00.815240+00:00",
+  "attempted": true,
+  "stage": "output",
+  "returncode": 0,
+  "revision": "0fb2325567e21011589641544e32427c8244e2a9",
+  "environment": {
+    "python": "3.10.22",
+    "rdkit": "2026.3.6",
+    "numpy": "1.26.4",
+    "torch": "2.3.1",
+    "transformers": "4.18.0",
+    "pandas": "2.3.3"
+  },
+  "checkpoint": "Parrot_train_in_USPTO_Condition_enhance",
+  "settings": {
+    "config": "configs/config_inference_use_uspto.yaml",
+    "flags": [
+      "--num_workers",
+      "1",
+      "--inference_batch_size",
+      "1",
+      "--gpu",
+      "-1"
+    ],
+    "device": "cpu",
+    "top_k_retained": 3
+  },
+  "checkpoint_sha256": {
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/pytorch_model.bin": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/config.json": "8c5bf2b88086ae435cfb6fe276eaf1802bdd46fe97da18310abcd85f94101091",
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/model_args.json": "274677187cb6646af7ab980d68c09312525d1162b06d4bd5ac52e8818a7a7ef0",
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/tokenizer_config.json": "bf72b6c92f7c94460222457a6b71d9ac3fff17b12c7675745ba1db1785e369f1",
+    "outputs/Parrot_train_in_USPTO_Condition_enhance/vocab.txt": "376446c56a4b09c80fd716aacd3e191320e405e3b463863ab7e28af9bf252b45",
+    "dataset/source_dataset/USPTO_condition_final/USPTO_condition_alldata_idx.pkl": "aa8c4327b7a3729039cdba40e58ed51243a430f9f10aea67a2be552c0ce899f4"
+  },
+  "code_sha256": {
+    "inference.py": "ed811e5b4c93055695ce2c2ebf10a70a06c820af13f93bdc36fa96b12cdc09c6",
+    "models/utils.py": "707e0c64320e68a858b1e9962ca7cf47cf1122cd2122ac4c5a60849c0819c7b1",
+    "models/parrot_model.py": "dd5612bb5854c465325d9e70bc9b041ca1a280fdcf7bf660809c94443f224f84",
+    "models/model_layer.py": "ec9d78dddc26bbe88115bece58063de6c1998fbb4f26ae44ff82803203ce4cb1",
+    "preprocess_script/uspto_script/utils.py": "f701c7d5efb273b0337a434b6a5219716fc1241fcfe8d37c02a9794e3003c4a9"
+  },
+  "elapsed_seconds": 17.40599999999995,
+  "local_log_sha256": "e66d9e3c3962c7a24204d03cbfc20a3e114ca8a97118945f102d92865219888a",
+  "files": {
+    "input.txt": "6e412cf00acbdfc83b1f8e0b667ed5cdfba06a6e842230b746f6f6aba987b32e",
+    "output.csv": "04b6e8d39421af1424916a33303f144787be9e25ba85df9edbb5d33f138b0335",
+    "parrot.yaml": "0fccbcda54d89e258d71417333b3126440d9d4976735abeacb3e9d6008a329a7"
+  }
+}

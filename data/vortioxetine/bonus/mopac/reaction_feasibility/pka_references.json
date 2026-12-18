@@ -1,0 +1,58 @@
+{
+  "retrieved": "2026-12-17",
+  "target": {
+    "name": "2,4-dimethylbenzenethiol",
+    "smiles": "Cc1ccc(S)c(C)c1",
+    "cas": "13616-82-5",
+    "pubchem_cid": 83617,
+    "experimental_pka": null,
+    "status": "No verified experimental pKa located in the sources searched",
+    "secondary_prediction": {
+      "value": 7.02,
+      "uncertainty_as_displayed": 0.48,
+      "unit": "dimensionless",
+      "type": "Predicted; method and solvent unspecified; not used for quantitative equilibrium",
+      "url": "https://www.chemicalbook.com/CASEN_13616-82-5.htm",
+      "location": "Chemical Properties [pka], lines 74-75; SMILES lines 88-89"
+    }
+  },
+  "references": [
+    {
+      "name": "Thiophenol (analog only)",
+      "smiles": "Sc1ccccc1",
+      "pka": 6.6,
+      "unit": "dimensionless",
+      "type": "compiled reference value, not a new measurement; original method not checked",
+      "temperature_c": 25,
+      "solvent": "aqueous reference context; source does not give individual measurement conditions",
+      "url": "https://owl.umass.edu/departments/OrganicChemistry/appendix/pKaTable.html",
+      "location": "Thiophenol row; heading 25 C; footnote Serjeant and Dempsey IUPAC 1979"
+    },
+    {
+      "name": "Bicarbonate ion",
+      "smiles": "O=C(O)[O-]",
+      "pka": 10.33,
+      "unit": "dimensionless",
+      "type": "compiled aqueous reference value",
+      "temperature_c": 25,
+      "ionic_strength": 0,
+      "solvent": "water",
+      "url": "https://terpconnect.umd.edu/~alba/ence433/S-99/exam1/exam1.html",
+      "location": "Selected Acidity Constants (Aqueous Solution, 25 C, I=0), Bicarbonate ion row"
+    }
+  ],
+  "mopac_manual": [
+    {
+      "url": "https://openmopac.net/Manual/pKa_table.html",
+      "finding": "pKa keyword predicts ionizable hydrogen attached to oxygen using hydrogen charge and O-H length; S-H outside scope"
+    },
+    {
+      "url": "https://openmopac.net/Manual/eps.html",
+      "finding": "EPS selects solvent dielectric and enables COSMO"
+    },
+    {
+      "url": "https://openmopac.net/Manual/charges.html",
+      "finding": "CHARGES identifies ionized sites then stops; separate from partial-charge analysis"
+    }
+  ]
+}

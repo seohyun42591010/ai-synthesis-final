@@ -1,0 +1,3 @@
+species,smiles,formula,total_formal_charge_e,electron_count,multiplicity,sulfur_atom_1based,sulfur_partial_charge_e,partial_charge_method,s_h_angstrom,c_s_angstrom,homo_ev,lumo_ev,gap_ev_derived,heat_of_formation_kcal_mol,gradient_norm_kcal_mol_angstrom,optimization_converged,scf_converged,source
+neutral,Cc1ccc(S)c(C)c1,C8H10S,0,74,1,6,-0.248618,MOPAC NET ATOMIC CHARGES (NDDO population analysis; not electrostatic-potential fitted),1.3452529251687362,1.7681267406562555,-8.891,-0.704,8.187,-4.30415,0.35235,True,True,neutral/final.out
+thiolate,Cc1ccc([S-])c(C)c1,C8H9S-,-1,74,1,6,-1.040083,MOPAC NET ATOMIC CHARGES (NDDO population analysis; not electrostatic-potential fitted),,1.7633811662521162,-8.438,0.058,8.496,-101.78701,0.40654,True,True,thiolate/final.out

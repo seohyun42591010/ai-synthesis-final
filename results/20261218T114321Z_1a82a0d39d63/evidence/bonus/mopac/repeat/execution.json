@@ -1,0 +1,20 @@
+{
+  "mopac_version": "MOPAC version 23.2.5 commit 7594e92530d2b6348c70e98f9758a007e5941c5b",
+  "mopac_executable_sha256": "9584ac8f95aeff0b6fd625cd6599ad43063c4a84200259399f17032ffda21497",
+  "argv": [
+    "C:\\Program Files\\MOPAC\\bin\\mopac.EXE",
+    "vortioxetine.mop"
+  ],
+  "working_directory": "repeat",
+  "keywords": "PM7 XYZ CHARGE=0 SINGLET GNORM=0.5 AUX",
+  "input_sha256": "fda90b87c3812f671f7d7802b0d08049bdf6db757bb4fce30e3101e30ee0c8a1",
+  "exit_code": 0,
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "rdkit": "2023.09.6",
+  "initial_structure": null
+}

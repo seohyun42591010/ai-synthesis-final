@@ -1,0 +1,10 @@
+Loading template-based expansion policy model from data/uspto_model.onnx to uspto
+Loading templates from data/uspto_unique_templates.csv.gz to uspto
+Loading filter policy model from data/uspto_filter_model.onnx to uspto
+Loading stock from InMemoryInchiKeyQuery to zinc
+Selected as stock: zinc
+Compounds in stock: 17422831
+Selected as expansion policy: uspto
+Selected as filter policy: uspto
+Done with CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C in 0.457 s and is solved
+Output saved to course-results\vortioxetine\aizynth_routes.json

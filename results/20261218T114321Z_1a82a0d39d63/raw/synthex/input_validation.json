@@ -1,0 +1,5 @@
+{
+  "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+  "rdkit_valid": true,
+  "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1"
+}

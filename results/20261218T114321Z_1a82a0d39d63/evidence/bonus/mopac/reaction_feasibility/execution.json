@@ -1,0 +1,53 @@
+{
+  "version": "MOPAC version 23.2.5 commit 7594e92530d2b6348c70e98f9758a007e5941c5b",
+  "executable_sha256": "9584ac8f95aeff0b6fd625cd6599ad43063c4a84200259399f17032ffda21497",
+  "rdkit": "2023.09.6",
+  "runs": [
+    {
+      "species": "neutral",
+      "job": "charge_check",
+      "keywords": "PM7 XYZ CHARGE=0 SINGLET CHARGES",
+      "exit_code": 0
+    },
+    {
+      "species": "neutral",
+      "job": "final",
+      "keywords": "PM7 XYZ CHARGE=0 SINGLET GNORM=0.5 LET DDMIN=0.0 AUX EPS=78.4",
+      "exit_code": 0
+    },
+    {
+      "species": "thiolate",
+      "job": "charge_check",
+      "keywords": "PM7 XYZ CHARGE=-1 SINGLET CHARGES",
+      "exit_code": 0
+    },
+    {
+      "species": "thiolate",
+      "job": "final",
+      "keywords": "PM7 XYZ CHARGE=-1 SINGLET GNORM=0.5 LET DDMIN=0.0 AUX EPS=78.4",
+      "exit_code": 0
+    }
+  ],
+  "solvent": "COSMO EPS=78.4",
+  "repeat_run": false,
+  "frequency_analysis": false,
+  "date": "2026-12-17",
+  "optimization_attempts": [
+    {
+      "file": "neutral/optimization.out",
+      "status": "incomplete trust radius; gradient 0.62960"
+    },
+    {
+      "file": "neutral/bfgs.out",
+      "status": "incomplete; gradient 3.10221"
+    },
+    {
+      "file": "neutral/final.out",
+      "status": "converged; gradient 0.35235"
+    },
+    {
+      "file": "thiolate/final.out",
+      "status": "converged; gradient 0.40654"
+    }
+  ]
+}

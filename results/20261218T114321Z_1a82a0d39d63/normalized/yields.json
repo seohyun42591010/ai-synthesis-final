@@ -1,0 +1,44 @@
+[
+  {
+    "status": "not_applicable",
+    "inference_performed": false,
+    "evidence_id": "scope-yieldbert",
+    "step_id": "az-1-s1",
+    "model_id": "yieldbert",
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reaction_class": "aryl C–S formation (net change)",
+    "conditions_present": false,
+    "in_training_reaction_class": false,
+    "domain_confidence": "out_of_domain",
+    "applicable_as_yield_prediction": false,
+    "raw_model_output_percent": null,
+    "reportable_yield_percent": null,
+    "applicability_reason": "FullCV_01은 아릴 할라이드와 p-톨루이딘의 C–N 반응군. 현재 C–S 변환과 Pd·리간드·염기·첨가제 입력 규약이 일치하지 않음.",
+    "checkpoint_info": {
+      "path": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/pytorch_model.bin",
+      "sha256": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210"
+    },
+    "heldout_metrics": null
+  },
+  {
+    "status": "not_applicable",
+    "inference_performed": false,
+    "evidence_id": "scope-drfp_regression",
+    "step_id": "az-1-s1",
+    "model_id": "drfp_regression",
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reaction_class": "aryl C–S formation (net change)",
+    "conditions_present": false,
+    "in_training_reaction_class": false,
+    "domain_confidence": "out_of_domain",
+    "applicable_as_yield_prediction": false,
+    "raw_model_output_percent": null,
+    "reportable_yield_percent": null,
+    "applicability_reason": "DRFP 지문을 받는 보존 XGBoost는 C–N 반응군. 별도 AZ 회귀의 용매·염기 규약과 학습된 RF 파일 및 해당 C–S 검증 근거 미확인.",
+    "checkpoint_info": {
+      "path": "models/buchwald-hartwig-xgb-model.json",
+      "sha256": "fb3180492262c0c331b59c64f605b9a2aefb7a219dbede18cc94fc7b942464b5"
+    },
+    "heldout_metrics": null
+  }
+]

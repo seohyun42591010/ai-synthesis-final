@@ -1,0 +1,33 @@
+{
+  "id": "EP2894154A1-Example9",
+  "source": "https://patents.google.com/patent/EP2894154A1/en",
+  "section": "Example 9 (VIIa, free base), Scheme 3",
+  "checked": "2026-12-16",
+  "steps": [
+    "IVa 디아조화",
+    "VI 첨가와 후속 C–S 결합 형성"
+  ],
+  "reported_conditions": [
+    {
+      "stage": "IVa, AcOH/H₂O, NaNO₂",
+      "temperature_celsius": 5,
+      "duration": "1.5 h"
+    },
+    {
+      "stage": "VI 첨가 후",
+      "temperature_celsius": 5,
+      "duration": "30 min"
+    },
+    {
+      "stage": "후속 가열",
+      "temperature_celsius": 70,
+      "duration": "20 h"
+    }
+  ],
+  "literature_yield": null,
+  "yield_type": null,
+  "isolated_mass": null,
+  "status": "not_reported",
+  "directly_comparable": false,
+  "reason": "정제 후 VIIa의 성상·NMR·MS 기재. 생성물 질량과 수율 미기재. 모델의 단일 순변환은 문헌의 단계별 조작을 특정하지 않음."
+}

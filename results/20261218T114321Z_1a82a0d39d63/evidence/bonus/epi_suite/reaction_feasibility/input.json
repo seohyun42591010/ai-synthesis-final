@@ -1,0 +1,13 @@
+{
+  "route_id": "az-1",
+  "step_id": "az-1-s1",
+  "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "materials": [
+    {"id":"reactant_1","name":"2,4-dimethylbenzenethiol","smiles":"Cc1ccc(S)c(C)c1"},
+    {"id":"reactant_2","name":"2-(piperazin-1-yl)aniline","smiles":"Nc1ccccc1N1CCNCC1"},
+    {"id":"product","name":"vortioxetine free base","smiles":"Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1"}
+  ],
+  "temperature_source": "data/vortioxetine/conditions/askcos_serving/output.json",
+  "temperature_conversion": "ASKCOS JSON temperature is kelvin; phase comparison uses °C = K - 273.15",
+  "pressure_assumption": "pure-substance screening at approximately 1 atm; no reduced-pressure boiling point substituted"
+}

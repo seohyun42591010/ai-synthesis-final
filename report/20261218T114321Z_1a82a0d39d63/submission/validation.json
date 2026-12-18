@@ -1,0 +1,74 @@
+{
+  "status": "docx_only_pass",
+  "run_id": "20261218T114321Z_1a82a0d39d63",
+  "context_sha256": "a36dfcc520ef3e1cf78a10b626a98ced430d8ab240c83c5e4d7f33455242eedb",
+  "markdown_sha256": "2eaac9c166ca4c1ffd401cd2b329372059cd989ce1cb323a8e855f57f0f10a94",
+  "skill_sha256": {
+    "references/chemistry_rules.md": "07a96c7aa9d5be666e6f95c134dc7f9f1db02392a4c69289305ca966824ee372",
+    "references/failure_policy.md": "ba17aaed7d2b2ce3eb9a40bea0cf1103bdd0d30ffac27fd303172eff8672ead8",
+    "references/model_contracts.md": "229e5f0f8191dd42853d9a6b9ccfed481986660eb7046d7879480b7c183760ed",
+    "references/report_style.md": "458b2b6d7bbd2239dc7753e784c9b0a3a29260d59b9d5829ff0e9424d742447d",
+    "SKILL.md": "2fec809280dc5d221028149faaa7ad5f8ef0eb85480b3e9b9097df8cbae2fccb"
+  },
+  "skill_snapshot_matched": false,
+  "submitter_config_used": false,
+  "development_stage": "2.1.2 final-analysis-contract; DOCX-only",
+  "figure_manifest": "figure_manifest.json",
+  "authored_content_preservation": "content_preservation.json",
+  "original_image_count": 14,
+  "generated_image_count": 3,
+  "skill_version": "2.1.2-final-analysis-contract",
+  "docx_text_preservation": {
+    "status": "pass",
+    "checked_authored_blocks_or_cells": 166,
+    "policy": "Every authored paragraph, heading, list item and table cell retained; standalone figure references merged with captions."
+  },
+  "docx_original_images": 17,
+  "pdf_page_count": null,
+  "page_count_verification": "unverified",
+  "pdf_conversion": "not_performed",
+  "pdf_inspection": "not_performed",
+  "pdf_preview_generation": "not_performed",
+  "full_docx_pdf_validation": "not_performed",
+  "parallel_layout": {
+    "required_parallel_pairs": 6,
+    "actual_parallel_pairs": 6,
+    "valid_pairs": [
+      [
+        "thiol",
+        "aniline"
+      ],
+      [
+        "ds_ball_and_stick",
+        "ds_space_filling"
+      ],
+      [
+        "ds_bond_distance",
+        "ds_bond_angle"
+      ],
+      [
+        "ds_dihedral_angle",
+        "ds_nonbonded_distance"
+      ],
+      [
+        "ds_rf_thiol_ball_and_stick",
+        "ds_rf_thiol_cpk"
+      ],
+      [
+        "ds_rf_aniline_ball_and_stick",
+        "ds_rf_aniline_cpk"
+      ]
+    ],
+    "missing_or_misplaced_pairs": [],
+    "status": "pass"
+  },
+  "automated_checks": [
+    "context and artifact hashes",
+    "18 required Markdown data markers",
+    "17 figures and six parallel pairs",
+    "DOCX embedded image bytes and content preservation",
+    "DOCX required parallel pair layout"
+  ],
+  "visual_review": "pending",
+  "chemical_prose_review": "pending"
+}

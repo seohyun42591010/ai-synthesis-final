@@ -1,0 +1,14 @@
+{
+  "execution_timestamp_local":"2026-12-17",
+  "platform":"Windows desktop; Google Chrome UI",
+  "application":"EPA EPI Suite Web Beta",
+  "application_version":"1.1.0",
+  "official_url":"https://episuite.dev/",
+  "runs":[
+    {"smiles":"Cc1ccc(S)c(C)c1","status":"success","export":"epi_suite_dimethylbenzenethiol.csv"},
+    {"smiles":"Nc1ccccc1N1CCNCC1","status":"success","export":"epi_suite_piperazinylaniline.csv"}
+  ],
+  "experimental_data":"Not available for MP, BP, vapor pressure, log Kow and water solubility in both SMILES-input exports",
+  "reproducibility":"One successful web export per new reactant; no second rerun requested",
+  "prohibited_actions_respected":["No MOPAC rerun","No Discovery Studio rerun","No AI inference","No Skill or report_context edit","No Solar Pro4","No GitHub upload"]
+}

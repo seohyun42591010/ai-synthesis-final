@@ -1,0 +1,118 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.5                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 1)              Thu Dec 17 19:42:28 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  SINGLET    - SPIN STATE DEFINED AS A SINGLET
+ *  CHARGES    - IDENTIFY AND PRINT CHARGED ATOMS
+ *
+ *
+ *
+ *                 CHARGE ON SYSTEM = -1
+ *
+ *
+ *
+ *  XYZ        - CARTESIAN COORDINATE SYSTEM TO BE USED
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *******************************************************************************
+PM7 XYZ CHARGE=-1 SINGLET CHARGES
+ thiolate
+ ETKDGv3 MMFF94 single conformer
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+ 
+     1       C         -2.57113882  *  -0.81432828  *   0.07740623  *
+     2       C         -1.25545686  *  -0.10379780  *  -0.00298713  *
+     3       C         -1.19898519  *   1.25210300  *  -0.33274879  *
+     4       C          0.03293882  *   1.90139733  *  -0.43785661  *
+     5       C          1.22516672  *   1.20392453  *  -0.22573928  *
+     6       S          2.76956475  *   2.14210729  *  -0.38813539  *
+     7       C          1.19544030  *  -0.16297430  *   0.09268947  *
+     8       C          2.44272228  *  -0.97161352  *   0.32505059  *
+     9       C         -0.05591267  *  -0.80236732  *   0.19468536  *
+    10       H         -2.82921128  *  -1.23665298  *  -0.89860853  *
+    11       H         -3.36780318  *  -0.13000591  *   0.38777605  *
+    12       H         -2.53379874  *  -1.62315476  *   0.81473717  *
+    13       H         -2.10655282  *   1.81989436  *  -0.51097083  *
+    14       H          0.06012329  *   2.95839365  *  -0.69011655  *
+    15       H          2.20388999  *  -2.01407601  *   0.56349714  *
+    16       H          3.01090948  *  -0.57250929  *   1.17143851  *
+    17       H          3.06871595  *  -0.98410204  *  -0.57298819  *
+    18       H         -0.09061201  *  -1.86223795  *   0.43287079  *
+ 
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         C         -2.5711     -0.8143      0.0774
+     2         C         -1.2555     -0.1038     -0.0030
+     3         C         -1.1990      1.2521     -0.3327
+     4         C          0.0329      1.9014     -0.4379
+     5         C          1.2252      1.2039     -0.2257
+     6         S          2.7696      2.1421     -0.3881
+     7         C          1.1954     -0.1630      0.0927
+     8         C          2.4427     -0.9716      0.3251
+     9         C         -0.0559     -0.8024      0.1947
+    10         H         -2.8292     -1.2367     -0.8986
+    11         H         -3.3678     -0.1300      0.3878
+    12         H         -2.5338     -1.6232      0.8147
+    13         H         -2.1066      1.8199     -0.5110
+    14         H          0.0601      2.9584     -0.6901
+    15         H          2.2039     -2.0141      0.5635
+    16         H          3.0109     -0.5725      1.1714
+    17         H          3.0687     -0.9841     -0.5730
+    18         H         -0.0906     -1.8622      0.4329
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: C8 H9 S  =    18 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C1  
+
+
+ SINGLET STATE CALCULATION
+ 
+          All other ions
+
+   Ion Atom No.  Type    Charge
+    1       6      S       -1
+
+          COMPUTED CHARGE ON SYSTEM: -1, THIS IS THE SAME AS THE CHARGE DEFINED IN THE DATA-SET.
+
+          JOB STOPPED HERE BECAUSE KEYWORD "CHARGES" WAS USED
+
+ ******************************************************************************
+ *                                                                            *
+ *     Error and normal termination messages reported in this calculation     *
+ *                                                                            *
+ * JOB STOPPED HERE BECAUSE KEYWORD "CHARGES" WAS USED                        *
+ * JOB ENDED NORMALLY                                                         *
+ *                                                                            *
+ ******************************************************************************
+
+
+
+ TOTAL JOB TIME:             0.00 SECONDS
+
+ == MOPAC DONE ==

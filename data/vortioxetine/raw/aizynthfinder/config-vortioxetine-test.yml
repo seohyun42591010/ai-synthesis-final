@@ -1,0 +1,23 @@
+expansion:
+  uspto:
+    type: template-based
+    model: data/uspto_model.onnx
+    template: data/uspto_unique_templates.csv.gz
+filter:
+  uspto:
+    type: quick-filter
+    model: data/uspto_filter_model.onnx
+stock:
+  zinc:
+    type: inchiset
+    path: data/zinc_stock.hdf5
+
+search:
+  algorithm: mcts
+  time_limit: 120
+  iteration_limit: 200
+  max_transforms: 5
+  return_first: true
+
+post_processing:
+  all_routes: true

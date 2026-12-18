@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "route_id": "az-1",
+  "step_id": "az-1-s1",
+  "mopac_pka": {
+    "status": "not_applicable",
+    "value": null,
+    "reason": "Only O-H hydrogens covered by documented empirical feature; no S-H pKa calculated"
+  },
+  "method": {
+    "software": "MOPAC 23.2.5",
+    "hamiltonian": "PM7",
+    "solvent_model": "COSMO",
+    "dielectric_constant": 78.4,
+    "optimizer": "EF LET DDMIN=0.0",
+    "gradient_threshold": 0.5,
+    "initial_geometry": "RDKit ETKDGv3 seed 9966051, MMFF94",
+    "conformers_per_species": 1
+  },
+  "electronic_properties": [
+    {
+      "species": "neutral",
+      "smiles": "Cc1ccc(S)c(C)c1",
+      "formula": "C8H10S",
+      "total_formal_charge_e": 0,
+      "electron_count": 74,
+      "multiplicity": 1,
+      "sulfur_atom_1based": 6,
+      "sulfur_partial_charge_e": -0.248618,
+      "partial_charge_method": "MOPAC NET ATOMIC CHARGES (NDDO population analysis; not electrostatic-potential fitted)",
+      "s_h_angstrom": 1.3452529251687362,
+      "c_s_angstrom": 1.7681267406562555,
+      "homo_ev": -8.891,
+      "lumo_ev": -0.704,
+      "gap_ev_derived": 8.187,
+      "heat_of_formation_kcal_mol": -4.30415,
+      "gradient_norm_kcal_mol_angstrom": 0.35235,
+      "optimization_converged": true,
+      "scf_converged": true,
+      "source": "neutral/final.out"
+    },
+    {
+      "species": "thiolate",
+      "smiles": "Cc1ccc([S-])c(C)c1",
+      "formula": "C8H9S-",
+      "total_formal_charge_e": -1,
+      "electron_count": 74,
+      "multiplicity": 1,
+      "sulfur_atom_1based": 6,
+      "sulfur_partial_charge_e": -1.040083,
+      "partial_charge_method": "MOPAC NET ATOMIC CHARGES (NDDO population analysis; not electrostatic-potential fitted)",
+      "s_h_angstrom": null,
+      "c_s_angstrom": 1.7633811662521162,
+      "homo_ev": -8.438,
+      "lumo_ev": 0.058,
+      "gap_ev_derived": 8.496,
+      "heat_of_formation_kcal_mol": -101.78701,
+      "gradient_norm_kcal_mol_angstrom": 0.40654,
+      "optimization_converged": true,
+      "scf_converged": true,
+      "source": "thiolate/final.out"
+    }
+  ],
+  "atom_correspondence": "S6/C5 in both SDFs; S-H hydrogen is neutral atom 15; remaining atom map in input.json; these are not retrosynthesis mapping numbers",
+  "base_assessment": {
+    "askcos_source": "data\\vortioxetine\\conditions\\askcos_serving\\output.json",
+    "askcos_sha256": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+    "potassium_carbonate_present_ranks": [
+      2,
+      3
+    ],
+    "role_in_model": null,
+    "role_interpretation": "carbonate base is chemical interpretation, not an ASKCOS-assigned role",
+    "equilibrium": "ArSH + CO3(2-) <=> ArS(-) + HCO3(-)",
+    "conclusion_ko": "수용액의 티오페놀 유사체 참고 pKa와 탄산수소 이온의 pKa 차이는 탄산염의 티올 탈양성자화 관여 가능성을 지지한다. 정확한 대상의 검증된 실험 pKa를 확보하지 못했으므로 정량 평형상수는 제시하지 않는다. 아릴아민 활성화와 전체 C-S 결합 형성의 타당성은 별개로 남는다."
+  },
+  "interpretation_ko": "음이온에서 황의 순원자전하가 더 음으로 나타나며 HOMO 에너지가 높아진다. 이는 동일 PM7/COSMO 설정에서 전자 분포와 궤도 특성이 달라짐을 나타낸다. 부분전하는 관측량이나 형식전하 자체가 아니며, 생성 엔탈피의 차이만으로 탈양성자화 자유에너지 또는 pKa를 얻을 수 없다.",
+  "limitations": [
+    "single conformer; no frequency verification or global-minimum search",
+    "COSMO dielectric only; no explicit water, potassium ion pairing, ionic strength or actual mixed solvents",
+    "not a reaction energy, transition-state, kinetic, safety, yield or experimental-success verification",
+    "target experimental pKa unavailable; secondary prediction has unspecified solvent/model"
+  ],
+  "validation": {
+    "charge_check_neutral": 0,
+    "charge_check_thiolate_sulfur": -1,
+    "total_electrons_each": 74,
+    "occupied_valence_orbitals_each": 24,
+    "partial_charge_sums_match": true,
+    "original_mopac_epi_files_preserved": true,
+    "rerun_reproducibility_tested": false
+  },
+  "evidence_hashes": {
+    "neutral\\bfgs.mop": "b877415bc5ee34c3c3676359e06a0cbcf1068e169600c423365efa6852c0e856",
+    "neutral\\bfgs.out": "79cb3f5852b2677496c9e944f00c5d27c85f9e788b196cddf719403451c08872",
+    "neutral\\charge_check.mop": "ff3bbb81a1e290c688c00cf1af75c3de423af9014350301dda645911de6b7e90",
+    "neutral\\charge_check.out": "80c5d79840e06a6ca4264d73877593fc2caf7fb92ee00682d024bd2dd7574e8b",
+    "neutral\\final.mop": "67c6285fe0fa40744d2b18a516f3eba1661470fd94f4286f692e07df2eabba65",
+    "neutral\\final.out": "a1a7621118c41d3b25c7336f00f7bc60e95fc8d34a60fb5ea60948095ebae3de",
+    "neutral\\initial.sdf": "1de3c3559b0621db879c8c371b4dee71e9689ecb67ec53ce2cc7c9280c5a5b9a",
+    "neutral\\initial.xyz": "0ee10efb4f3be5c86d0f9b4ca3e5eb7067eb1d6fc3785c096827c6161980bdcc",
+    "neutral\\optimization.mop": "bd84ecf503b16841b3a669557f7831c4c1e5bc1ef15e9cf234cb8652e4d22521",
+    "neutral\\optimization.out": "e0917ab6ad024e7dab38a64ed574bb954d05b3600edfb36d6e8e846ded770648",
+    "neutral\\optimized.sdf": "b1c21989148d70eb7864232a83466fa3da1bc5667b2b39f5d4d43836bbf76037",
+    "neutral\\optimized.xyz": "1e4fe3f5da80246cd3d3e04d4401e573d4df900940cf4acef1f7b1ffae15bc9b",
+    "thiolate\\charge_check.mop": "50131c90e12b59cbefe432469dd3397a8b989907113fb09d87f85191ad12e784",
+    "thiolate\\charge_check.out": "a330c0308309fc55c1971508f623e3599ad2e30a44bcec9cedd59d3a78efa782",
+    "thiolate\\final.mop": "e4add51a64f1c69e0caef5eded1f4def4384bb15ad690ee5624f11ce177a9496",
+    "thiolate\\final.out": "e92a25994e6dc94905651a1d07baa53ea7b5361f7a26900f132938a0ff04aa94",
+    "thiolate\\initial.sdf": "af051f3e73fa00cb8c6a4cc3019dd0bfacbe4cc56bcc31f4fe869e545f37d280",
+    "thiolate\\initial.xyz": "eeebe342bbe3789b95f268ac5ad95eb4375ddddf7bf68bd638a291803170fa1e",
+    "thiolate\\optimized.sdf": "da71fc282c495c01cc7c3540711295b4bf21486b74ef7f29d623850d4e46c285",
+    "thiolate\\optimized.xyz": "914650f286e2c5c9b65dd96a82cfb0fbc9612a8897d0d2a0028648d3fffc9f04"
+  }
+}

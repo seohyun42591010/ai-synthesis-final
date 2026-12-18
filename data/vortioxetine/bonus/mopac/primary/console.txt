@@ -1,0 +1,8 @@
+Version: MOPAC version 23.2.5 commit 7594e92530d2b6348c70e98f9758a007e5941c5b
+Command: "C:\Program Files\MOPAC\bin\mopac.EXE" vortioxetine.mop
+
+
+          MOPAC Job: "vortioxetine.mop" ended normally on Dec 17, 2026, at 15:42.
+
+
+Return code: 0

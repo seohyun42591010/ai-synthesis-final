@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-16T10:48:21.842846+00:00",
+  "stage": "output",
+  "worker_sha256": "9ad5463bce7241d4269b6f516442d68fb531c519de4f76e15a50c2e3ea967c9c",
+  "loader": "tf.compat.v1.saved_model.load",
+  "signature": "serving_default",
+  "predict_calls": 1,
+  "output_sha256": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+  "elapsed_seconds": 1.4219999999995707
+}

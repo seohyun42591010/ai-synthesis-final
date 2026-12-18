@@ -1,0 +1,77 @@
+{
+  "scope": "az-1-s1",
+  "kind": "qualitative_review",
+  "experimental_validation": false,
+  "reference": "EP2894154A1-Example9",
+  "basis": "원자 매핑에서 피페라진 치환 고리의 C–N(7,22)이 사라지고 C–S(7,6)가 생긴다. 방향족 아민의 이탈을 설명할 활성화 근거가 필요하다. AiZynthFinder는 Unrecognized로 분류했다. 여섯 후보 모두 아질산염과 단계별 디아조화 근거가 없어 특허 절차 재현이나 직접 치환의 타당성을 입증하지 못한다.",
+  "limits": "구조와 성분 목록에 근거한 정성 검토다. 순서·농도·시간·압력·상태·부반응을 모델 출력만으로 확정할 수 없다. 충돌을 찾지 못한 경우도 안전성 판정은 보류한다.",
+  "candidates": {
+    "askcos-1": {
+      "components": "톨루엔",
+      "fit": "톨루엔만 추가됐다. 42.12 °C 단일 예측에는 특허의 저온 활성화와 후속 가열 구분이 없다.",
+      "interaction": "성분 목록에서 직접적인 산·염기 충돌은 뚜렷하지 않다. 극성이 다른 두 기질의 용해도와 상 분리는 미확인이다.",
+      "check": "아릴아민 활성화 근거와 실제 기질 용해성 확인 필요.",
+      "flags": [
+        "activation_unresolved",
+        "solubility_unchecked"
+      ]
+    },
+    "askcos-2": {
+      "components": "물, 아세트산에틸, 탄산칼륨",
+      "fit": "물은 공통이지만 탄산염은 특허의 산성 단계와 상충할 수 있다. 아세트산에틸은 특허에서 추출에 사용됐다.",
+      "interaction": "수상·유기상 분리 가능성이 있다. 탄산염과 산을 임의로 합치면 중화와 기체 발생이 가능하다. 산은 이 후보의 예측 성분에 없다.",
+      "check": "상 분배, 염기성 매질에서의 에스터 안정성 및 반응 단계별 산도 확인 필요.",
+      "flags": [
+        "activation_unresolved",
+        "phase_partition",
+        "acid_base_if_combined"
+      ]
+    },
+    "askcos-3": {
+      "components": "물, 탄산칼륨",
+      "fit": "염기가 티올의 해리에 영향을 줄 수 있으나 아릴아민 활성화는 설명하지 못한다. 특허의 산성 단계와 다르다.",
+      "interaction": "탄산염에 의한 산도 변화와 소수성 기질의 낮은 수용성 가능성이 있다. 산성 문헌 조건과 합칠 경우 중화가 우려된다.",
+      "check": "기질 용해성, 산도와 황 화학종, 산화 부반응 여부 확인 필요.",
+      "flags": [
+        "activation_unresolved",
+        "solubility_unchecked",
+        "acid_base_if_combined"
+      ]
+    },
+    "parrot-1": {
+      "components": "디클로로메탄",
+      "fit": "용매 슬롯만 채워졌다. 특허의 산성 수용액 및 아질산염이 없다.",
+      "interaction": "두 번째 추가 성분과의 충돌은 평가할 자료가 없다. 휘발성 용매에 특허 가열 조건을 그대로 옮길 근거가 없다.",
+      "check": "아민 활성화, 용해도와 휘발성 검토 필요.",
+      "flags": [
+        "activation_unresolved",
+        "volatility",
+        "special_token"
+      ]
+    },
+    "parrot-2": {
+      "components": "메탄올, 디클로로메탄, Cl",
+      "fit": "Cl이 reagent1에 있으나 형태와 농도는 미상이다. 산으로 해석해도 디아조화에 필요한 아질산염이 확인되지 않는다.",
+      "interaction": "산성 성분일 경우 피페라진과 아민의 양성자화로 용해성·반응성이 달라질 수 있다. 혼합 용매의 휘발성도 고려해야 한다.",
+      "check": "Cl의 실제 물질 형태, 염 형성과 용매 조성 확인 필요.",
+      "flags": [
+        "activation_unresolved",
+        "ambiguous_Cl",
+        "possible_protonation",
+        "special_token"
+      ]
+    },
+    "parrot-3": {
+      "components": "Cl",
+      "fit": "Cl이 solvent1에 단독 등장한다. 이 표기만으로 용매 형태와 수분 함량을 확정할 수 없다. 특허의 아세트산·물 조성과 다르다.",
+      "interaction": "산성으로 해석할 경우 기질의 염 형성이 가능하다. 다른 추천 성분이 없어 혼합 적합성은 판단하기 어렵다.",
+      "check": "용매 슬롯의 의미와 실제 매질, 반응 단계 및 활성화 근거 확인 필요.",
+      "flags": [
+        "activation_unresolved",
+        "ambiguous_solvent",
+        "possible_protonation",
+        "special_token"
+      ]
+    }
+  }
+}

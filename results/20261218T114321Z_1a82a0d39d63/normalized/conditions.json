@@ -1,0 +1,233 @@
+[
+  {
+    "step_id": "az-1-s1",
+    "source_model": "askcos",
+    "rank": 1,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": [
+      {
+        "smi_or_name": "Cc1ccc(S)c(C)c1",
+        "role": "REACTANT",
+        "amt": 1.0259259939193726
+      },
+      {
+        "smi_or_name": "Nc1ccccc1N1CCNCC1",
+        "role": "REACTANT",
+        "amt": 1.0
+      },
+      {
+        "smi_or_name": "Cc1ccccc1",
+        "amt": 10.145426750183105
+      }
+    ],
+    "assigned_roles": {
+      "Cc1ccc(S)c(C)c1": "REACTANT",
+      "Nc1ccccc1N1CCNCC1": "REACTANT",
+      "Cc1ccccc1": null
+    },
+    "temperature_kelvin": 315.27484130859375,
+    "temperature_celsius": 42.124841,
+    "time_hours": null,
+    "source_score": 0.03282005339860916,
+    "score_definition": "ASKCOS reagent score product",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "solubility_unchecked"
+    ],
+    "review_id": "askcos-1",
+    "raw_file": "data/vortioxetine/conditions/askcos_serving/output.json",
+    "raw_sha256": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+    "raw_locator": "/0"
+  },
+  {
+    "step_id": "az-1-s1",
+    "source_model": "askcos",
+    "rank": 2,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": [
+      {
+        "smi_or_name": "Cc1ccc(S)c(C)c1",
+        "role": "REACTANT",
+        "amt": 1.0028375387191772
+      },
+      {
+        "smi_or_name": "Nc1ccccc1N1CCNCC1",
+        "role": "REACTANT",
+        "amt": 1.0
+      },
+      {
+        "smi_or_name": "O",
+        "amt": 134.08164978027344
+      },
+      {
+        "smi_or_name": "CCOC(C)=O",
+        "amt": 25.154111862182617
+      },
+      {
+        "smi_or_name": "O=C([O][K])[O][K]",
+        "amt": 1.8166600465774536
+      }
+    ],
+    "assigned_roles": {
+      "Cc1ccc(S)c(C)c1": "REACTANT",
+      "Nc1ccccc1N1CCNCC1": "REACTANT",
+      "O": null,
+      "CCOC(C)=O": null,
+      "O=C([O][K])[O][K]": null
+    },
+    "temperature_kelvin": 298.6297302246094,
+    "temperature_celsius": 25.47973,
+    "time_hours": null,
+    "source_score": 0.01643642783164978,
+    "score_definition": "ASKCOS reagent score product",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "phase_partition",
+      "acid_base_if_combined"
+    ],
+    "review_id": "askcos-2",
+    "raw_file": "data/vortioxetine/conditions/askcos_serving/output.json",
+    "raw_sha256": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+    "raw_locator": "/1"
+  },
+  {
+    "step_id": "az-1-s1",
+    "source_model": "askcos",
+    "rank": 3,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": [
+      {
+        "smi_or_name": "Cc1ccc(S)c(C)c1",
+        "role": "REACTANT",
+        "amt": 1.0
+      },
+      {
+        "smi_or_name": "Nc1ccccc1N1CCNCC1",
+        "role": "REACTANT",
+        "amt": 1.0
+      },
+      {
+        "smi_or_name": "O",
+        "amt": 121.79242706298828
+      },
+      {
+        "smi_or_name": "O=C([O][K])[O][K]",
+        "amt": 1.7182515859603882
+      }
+    ],
+    "assigned_roles": {
+      "Cc1ccc(S)c(C)c1": "REACTANT",
+      "Nc1ccccc1N1CCNCC1": "REACTANT",
+      "O": null,
+      "O=C([O][K])[O][K]": null
+    },
+    "temperature_kelvin": 305.2187805175781,
+    "temperature_celsius": 32.068781,
+    "time_hours": null,
+    "source_score": 0.009174472652375698,
+    "score_definition": "ASKCOS reagent score product",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "solubility_unchecked",
+      "acid_base_if_combined"
+    ],
+    "review_id": "askcos-3",
+    "raw_file": "data/vortioxetine/conditions/askcos_serving/output.json",
+    "raw_sha256": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+    "raw_locator": "/2"
+  },
+  {
+    "step_id": "az-1-s1",
+    "source_model": "parrot",
+    "rank": 1,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": {
+      "catalyst1": "",
+      "solvent1": "ClCCl",
+      "solvent2": "",
+      "reagent1": "",
+      "reagent2": "[EOS]"
+    },
+    "assigned_roles": {
+      "ClCCl": "solvent1"
+    },
+    "temperature_kelvin": null,
+    "temperature_celsius": null,
+    "time_hours": null,
+    "source_score": -1.6993,
+    "score_definition": "Parrot beam search ranking score",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "volatility",
+      "special_token"
+    ],
+    "review_id": "parrot-1",
+    "raw_file": "data/vortioxetine/conditions/parrot/output.csv",
+    "raw_sha256": "04b6e8d39421af1424916a33303f144787be9e25ba85df9edbb5d33f138b0335",
+    "raw_locator": "CSV row 2"
+  },
+  {
+    "step_id": "az-1-s1",
+    "source_model": "parrot",
+    "rank": 2,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": {
+      "catalyst1": "",
+      "solvent1": "CO",
+      "solvent2": "ClCCl",
+      "reagent1": "Cl",
+      "reagent2": "[EOS]"
+    },
+    "assigned_roles": {
+      "CO": "solvent1",
+      "ClCCl": "solvent2",
+      "Cl": "reagent1"
+    },
+    "temperature_kelvin": null,
+    "temperature_celsius": null,
+    "time_hours": null,
+    "source_score": -2.5851,
+    "score_definition": "Parrot beam search ranking score",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "ambiguous_Cl",
+      "possible_protonation",
+      "special_token"
+    ],
+    "review_id": "parrot-2",
+    "raw_file": "data/vortioxetine/conditions/parrot/output.csv",
+    "raw_sha256": "04b6e8d39421af1424916a33303f144787be9e25ba85df9edbb5d33f138b0335",
+    "raw_locator": "CSV row 3"
+  },
+  {
+    "step_id": "az-1-s1",
+    "source_model": "parrot",
+    "rank": 3,
+    "reaction_smiles_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "raw_agents": {
+      "catalyst1": "",
+      "solvent1": "Cl",
+      "solvent2": "",
+      "reagent1": "",
+      "reagent2": "[EOS]"
+    },
+    "assigned_roles": {
+      "Cl": "solvent1"
+    },
+    "temperature_kelvin": null,
+    "temperature_celsius": null,
+    "time_hours": null,
+    "source_score": -2.649,
+    "score_definition": "Parrot beam search ranking score",
+    "compatibility_flags": [
+      "activation_unresolved",
+      "ambiguous_solvent",
+      "possible_protonation",
+      "special_token"
+    ],
+    "review_id": "parrot-3",
+    "raw_file": "data/vortioxetine/conditions/parrot/output.csv",
+    "raw_sha256": "04b6e8d39421af1424916a33303f144787be9e25ba85df9edbb5d33f138b0335",
+    "raw_locator": "CSV row 4"
+  }
+]

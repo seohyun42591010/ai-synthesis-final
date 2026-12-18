@@ -1,0 +1,6 @@
+name: Vortioxetine
+name_ko: 보티옥세틴
+smiles: Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1
+form: free_base
+pubchem_cid: 9966051
+selection_reason: 동일 표적에서 재고까지 연결된 경로와 경로 생성 실패의 근거를 함께 검토할 수 있다.

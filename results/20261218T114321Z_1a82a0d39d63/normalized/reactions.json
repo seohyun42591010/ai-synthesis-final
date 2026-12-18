@@ -1,0 +1,40 @@
+[
+  {
+    "step_id": "az-1-s1",
+    "reaction_smiles_forward": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reactants": [
+      "Cc1ccc(S)c(C)c1",
+      "Nc1ccccc1N1CCNCC1"
+    ],
+    "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reaction_class": {
+      "label": "0.0 Unrecognized",
+      "evidence": "USPTO template classification",
+      "confidence": "unknown"
+    },
+    "atom_balance_check": "not_checked",
+    "provenance_raw_path": "data/vortioxetine/raw/aizynthfinder/aizynth_routes.json",
+    "json_pointer": "/data/0/trees/0/children/0",
+    "policy": "uspto",
+    "template_hash": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12"
+  },
+  {
+    "step_id": "az-2-s1",
+    "reaction_smiles_forward": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reactants": [
+      "Cc1ccc(N)c(C)c1",
+      "Sc1ccccc1N1CCNCC1"
+    ],
+    "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "reaction_class": {
+      "label": "0.0 Unrecognized",
+      "evidence": "USPTO template classification",
+      "confidence": "unknown"
+    },
+    "atom_balance_check": "not_checked",
+    "provenance_raw_path": "data/vortioxetine/raw/aizynthfinder/aizynth_routes.json",
+    "json_pointer": "/data/0/trees/1/children/0",
+    "policy": "uspto",
+    "template_hash": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "started": "2026-12-16T10:46:54.159460+00:00",
+  "attempted": true,
+  "stage": "inference",
+  "returncode": 1,
+  "revision": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+  "environment": {
+    "python": "3.12.10",
+    "rdkit": "2026.9.1",
+    "numpy": "2.5.4",
+    "tensorflow": "2.21.0",
+    "pydantic": "1.10.24"
+  },
+  "checkpoint": "v2/condition/FP",
+  "worker_sha256": "b4981c1031451c826002c0a17cab9a87b88cc27bf3fe7e8e955cda8d5bec78d8",
+  "settings": {
+    "fp": {
+      "reagents_path": "app/resources/models/context/v2/stage0/reagents_list_minocc100.json",
+      "reagents_model_path": "app/resources/models/context/v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118",
+      "temperature_model_path": "app/resources/models/context/v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118",
+      "reagent_quantity_model_path": "app/resources/models/context/v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118",
+      "reactant_quantity_model_path": "app/resources/models/context/v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118",
+      "length": 2048,
+      "radius": 3
+    },
+    "n_conditions": 3,
+    "device": "cpu"
+  },
+  "checkpoint_sha256": {
+    "app/resources/models/context/v2/stage0/reagents_list_minocc100.json": "e4764a9f3db404b5e9d74bc0df8da90594a3091eddc31b8446dd0366fa7a66c6",
+    "app/resources/models/context/v2/stage0/reagent_conv_rules.json": "a9bed7a50c2f4992d036998e0196a8ca30a8cc677451d7282f23059f73a27005",
+    "app/resources/models/context/v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/saved_model.pb": "b8d1aa1304583eecb6b1572405ef7636e9fd2877d515e0530e02feadc47ee459",
+    "app/resources/models/context/v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/variables/variables.index": "c15962169c133bd33ba191e9ac25ab8152450de975e5d7c5de51de8b19dde864",
+    "app/resources/models/context/v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001": "0a10eaec63f62d201278a2bb8047e8a1fdaa7ae03bad47990578a5d786ceb12e",
+    "app/resources/models/context/v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/saved_model.pb": "ca2e4d981d337bf190514424f58d9a0d5ed629e25e0363e9978fa8cb36a4dfb3",
+    "app/resources/models/context/v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/variables/variables.index": "3f13b02b796945405603092180ac76d40745d664e6bb5fd6ad79ebac82e706a5",
+    "app/resources/models/context/v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001": "18ee027284e3c7ef8fe70623be075d70c6a13f99ddefa598a9d5f57c62873959",
+    "app/resources/models/context/v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/saved_model.pb": "7c4187275584e5b0fc8b369c6c29d293a080cc6d8d2cc7f8cb6f3c74638d7151",
+    "app/resources/models/context/v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/variables/variables.index": "ec2b5cba0493f7b6acec6767cd487ff96168f605d6694093446e2ec151b7f7d3",
+    "app/resources/models/context/v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001": "0317c31f1b7c5b99ae31f23f6f8b77407a0ddb9daa7509c362aba5bd53c9ab2e",
+    "app/resources/models/context/v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/saved_model.pb": "da01b08013a7c1c783179d4c797ec9be82d5095c5f6365ecf4fad079ae5e525d",
+    "app/resources/models/context/v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/variables/variables.index": "c40a3ca9f1802a97f70c9ad5fccd6b276a8da79aa2eca9d85ae7500d66b411de",
+    "app/resources/models/context/v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001": "b67f8b5d2bf19789581b052a5d4ce1c5c6d02b5758333a4797e2c6f5b83ffe93"
+  },
+  "code_sha256": {
+    "app/v2/api/deps.py": "c86bf238f847c33649e2016fae419396d26d42ea80a932626dacf502fe32b028",
+    "app/v2/api/endpoints.py": "46b8868995c55c082991c1a651438e49bbadfe82b33c74e4b8e82580cf5ed8bb",
+    "app/v2/services/recommender.py": "b96858f586cf2e8e6c8557c6ac2ffb81a5ed812b5b80dff611415a2c3aa96b39",
+    "app/v2/services/search.py": "70957080b2b651adffbb51443cbfc235bb76abc9219094d7575a66787e7df44e",
+    "app/v2/services/utils/smiles.py": "3b7e5f93a2cfd49798e9d3e81c4448bad0cfecb2fd840e13d8d60100629f73e0"
+  },
+  "elapsed_seconds": 1.8909999999996217,
+  "local_log_sha256": "d540ab8d9f9f870ed308dd5ebc4521d8963f9ab969d0c3539c82f9bb0aa9a6d8",
+  "error": "AttributeError: '_UserObject' object has no attribute 'add_slot'",
+  "error_type": "ValueError",
+  "files": {
+    "fp.json": "382ac5063d3c7c71a570726bb8b8da66b6555931db68e0672282c8305ad587b9",
+    "input.json": "a818df2d0578888d522bdc880d54e1c3b45399a3ffc0fc1300174c065036b1eb"
+  }
+}

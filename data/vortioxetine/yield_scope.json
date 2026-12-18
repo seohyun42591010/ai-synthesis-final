@@ -1,0 +1,162 @@
+{
+  "audit_date": "2026-12-16",
+  "method": "tools/inspect_yield_assets.py · 로컬 메타데이터 및 전체 입력표 집계, 코드 검토. 학습 및 추론 없음.",
+  "roots": {
+    "yieldbert": "rxn_yields/rxn_yields-master",
+    "drfp_regression": "drfp"
+  },
+  "yieldbert": {
+    "environment": {
+      "python": "3.11.9",
+      "torch": "2.4.0",
+      "transformers": "4.26.1",
+      "rxnfp": "0.1.0",
+      "rdkit": "2026.9.1"
+    },
+    "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/pytorch_model.bin",
+    "families": {
+      "buchwald_hartwig": 14,
+      "suzuki_miyaura": 10,
+      "uspto": 8
+    },
+    "settings": {
+      "regression": true,
+      "model_type": "bert",
+      "manual_seed": 42,
+      "max_seq_length": 300,
+      "num_train_epochs": 10,
+      "train_batch_size": 16,
+      "learning_rate": 0.00009659
+    },
+    "eval_file": {
+      "eval_loss": 0.052964638243585625,
+      "r2": 0.9485352411687722
+    },
+    "data": {
+      "sheet": "FullCV_01",
+      "all": {
+        "rows": 3955,
+        "unique": {
+          "Aryl halide": 15,
+          "Ligand": 4,
+          "Base": 3,
+          "Additive": 22
+        }
+      },
+      "yieldbert_train_by_script": {
+        "rows": 2767,
+        "unique": {
+          "Aryl halide": 15,
+          "Ligand": 4,
+          "Base": 3,
+          "Additive": 22
+        }
+      },
+      "yieldbert_test_by_script": {
+        "rows": 1188,
+        "unique": {
+          "Aryl halide": 15,
+          "Ligand": 4,
+          "Base": 3,
+          "Additive": 22
+        }
+      }
+    },
+    "sha256": {
+      "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+      "training_scripts/launch_buchwald_hartwig_training.py": "f6d11e9f74e006251b5a1a022cb0a9d34dec3314378aa563d06a458ed4ba95e9",
+      "rxn_yields/data.py": "4823e60518a1f7a9dca601ebf21b7f0e5efaf73c2f583151824c0e624fd26efb",
+      "data/uspto/README.md": "3d0539f605b8796e1b71a38cb56ee8e31102ae0a7af3ecb940fa017e884b3e55",
+      "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/pytorch_model.bin": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+      "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/config.json": "63ca5bb5c99914e7361389684a582970fad5e798d0f97395d69223baa518e36f",
+      "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/model_args.json": "d86d59c08f7ec7f2bdf022f9456b8e98efe6f6dc807f63e2eacefc3e9e6ad1b8",
+      "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/eval_results.txt": "693df9302e3ed733a87868a054c2c260bac344f51b4e4a5585b3b052d9303554",
+      "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/vocab.txt": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd"
+    },
+    "training": {
+      "family": "Buchwald–Hartwig C–N",
+      "inputs": [
+        "aryl halide",
+        "p-toluidine",
+        "Pd catalyst",
+        "ligand",
+        "base",
+        "additive",
+        "product"
+      ],
+      "split": "FullCV_01 / iloc[:2768-1] 및 iloc[2768-1:] (학습 코드 기준)",
+      "labels": "훈련 세트 평균과 표준편차로 표준화",
+      "evaluation_scope": "체크포인트 eval_results.txt. 해당 분할의 기록이며 보티옥세틴 성능이 아님.",
+      "alternatives": "Suzuki–Miyaura는 C–C 반응군. USPTO 중량별 모델은 존재하나 로컬 data/uspto에 README만 있고 해당 C–S 변환·조건 구성의 검증 자료 없음."
+    }
+  },
+  "drfp_regression": {
+    "environment": {
+      "python": "3.12.10",
+      "drfp": "0.3.8.dev4+gf3b713446",
+      "xgboost": "2.1.3",
+      "rdkit": "2024.9.4",
+      "scikit-learn": null
+    },
+    "checkpoint": "models/buchwald-hartwig-xgb-model.json",
+    "settings": {
+      "features": 2048,
+      "objective": "reg:squarederror",
+      "trees": 1836
+    },
+    "data": {
+      "rows": 3955,
+      "unique": {
+        "Aryl halide": 15,
+        "Ligand": 4,
+        "Base": 3,
+        "Additive": 22
+      }
+    },
+    "az_csv": {
+      "rows": 750,
+      "parseable": 750,
+      "aryl_CN_increase_and_halide_decrease": 728,
+      "aryl_CS_increase": 0
+    },
+    "sha256": {
+      "data/Dreher_and_Doyle_input_data.xlsx": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+      "data/az/az_no_rdkit.csv": "cb96e2434c2cf2ab90bd27723a7cf46fce95411256eed73f02a52faba443089d",
+      "models/buchwald-hartwig-xgb-model.json": "fb3180492262c0c331b59c64f605b9a2aefb7a219dbede18cc94fc7b942464b5",
+      "data/az/train_test_idxs.pickle": "0252f5d8abc1eeceb86293bcc790ee4592eca5491c3c1977be51b72244196319",
+      "src/drfp/fingerprint.py": "e37e4185cacfe1b426bb241da390d083f382b4f6b100099e5075251b9f517082",
+      "scripts/encoding/encode_buchwald_hartwig_reactions.py": "8206d14970eaf0a54e631f3fec24efa6d28faabc3b6890635d7e20cb2d8a571f",
+      "scripts/encoding/encode_az_reactions.py": "b26c5b6ac1d1e2af3625d2a4045ec9ad3c20d756d85e2c0f7693bc2d1dcc6d2c",
+      "scripts/training/yield_prediction_az_rf.py": "7e03a3a172ec4ce72805ea1057a60a3e5614cf09620b5d6319a40208624f5a51",
+      "scripts/training/save_bh_yield_pred_model.py": "718223a8f7a804a8146235a0dd327ce26c349ec0bd293e97052bc1232caf8687"
+    },
+    "training": {
+      "family": "Buchwald–Hartwig C–N",
+      "fingerprint": "DRFP",
+      "inputs": [
+        "aryl halide",
+        "p-toluidine",
+        "Pd catalyst",
+        "ligand",
+        "base",
+        "additive",
+        "product"
+      ],
+      "radius": 3,
+      "rings": true,
+      "split": "저장 스크립트의 split=3955, 검증 10% 분리, seed=42. 체크포인트와 개별 학습행 연결은 미확인.",
+      "az_alternative": {
+        "type": "AZ ELN RandomForestRegressor",
+        "inputs": [
+          "reactant_smiles",
+          "solvent_smiles",
+          "base_smiles",
+          "product_smiles"
+        ],
+        "n_estimators": 1000,
+        "random_state": 42,
+        "scope": "별도 학습 스크립트만 확인. 해당 AZ용 학습 완료 RF 파일 미확인. CSV 전체의 방향족 C–N 및 C–S 순증가 집계는 구조 진단이며 학습 분할 통계나 반응 분류가 아님."
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source": "conditions",
+  "step_id": "az-1-s1",
+  "files": {
+    "reaction.json": "d6e9a2b592f3821662030de4294827674e8bb520b21b54e047dcabfad60a0561",
+    "capture.json": "8be102c11e7c88a682e0c842fb2997ac1b133fde8fc0fd69fea9e40d4b3f8355",
+    "parrot/parrot.yaml": "0fccbcda54d89e258d71417333b3126440d9d4976735abeacb3e9d6008a329a7",
+    "parrot/output.csv": "04b6e8d39421af1424916a33303f144787be9e25ba85df9edbb5d33f138b0335",
+    "parrot/input.txt": "6e412cf00acbdfc83b1f8e0b667ed5cdfba06a6e842230b746f6f6aba987b32e",
+    "parrot/execution.json": "a1c6f970e94a29e9dde3a7f7354b412c2bddc1404ed0c1d8bc45e346ce533ed7",
+    "askcos_serving/output.json": "9654f8343e74f4e7a55aa716bf4406048e70f74e85631c2537f346bc2e29f41f",
+    "askcos_serving/execution.json": "bff706b48c309affb286d8bd17276e94cbed2b6a779cf3b5b3fcafe7c3b7f8a9",
+    "askcos/input.json": "a818df2d0578888d522bdc880d54e1c3b45399a3ffc0fc1300174c065036b1eb",
+    "askcos/fp.json": "382ac5063d3c7c71a570726bb8b8da66b6555931db68e0672282c8305ad587b9",
+    "askcos/execution.json": "ccf41c8f9b392fa05ae6985f41996da831bc6d86ed0c9e019f87a08093bd5e86",
+    "review.json": "07c74af126cb46a04517797ec00f4b45a6277133e71362e221f5219be8aaeafc",
+    "literature.json": "9d9806c01eeb444377f86c7049ecb4f428302c23f5cbf8697bfe2cca82c2bea7"
+  }
+}

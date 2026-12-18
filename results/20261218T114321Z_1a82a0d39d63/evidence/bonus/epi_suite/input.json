@@ -1,0 +1,9 @@
+﻿{
+  "compound": "Vortioxetine free base",
+  "pubchem_cid": 9966051,
+  "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "formula": "C18H22N2S",
+  "charge": 0,
+  "input_mode": "raw SMILES (no experimental data)",
+  "expected_structure": "free base; not hydrobromide or hydrochloride"
+}

@@ -1,0 +1,87 @@
+﻿{
+    "target":  {
+                   "name":  "vortioxetine free base",
+                   "pubchem_cid":  9966051,
+                   "smiles":  "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+                   "formula":  "C18H22N2S",
+                   "charge":  0,
+                   "molecular_mass_g_mol":  298.4491882324219
+               },
+    "source":  {
+                   "software":  "US EPA EPI Suite Web",
+                   "version":  "1.1.0",
+                   "input_mode":  "raw SMILES (no experimental data)",
+                   "execution_date":  "2026-12-17",
+                   "result_status":  "success"
+               },
+    "predictions":  {
+                        "melting_point":  {
+                                              "value":  174.6409454345703,
+                                              "unit":  "degC",
+                                              "model":  "MPBPWIN",
+                                              "method_detail":  null,
+                                              "experimental_value":  null
+                                          },
+                        "boiling_point":  {
+                                              "value":  425.9258117675781,
+                                              "unit":  "degC",
+                                              "model":  "MPBPWIN",
+                                              "method_detail":  null,
+                                              "experimental_value":  null
+                                          },
+                        "vapor_pressure":  {
+                                               "value":  5.4315123472845386E-08,
+                                               "unit":  "mmHg",
+                                               "temperature_degC":  25,
+                                               "pressure_pa":  7.2414008916466925E-06,
+                                               "model":  "MPBPWIN",
+                                               "experimental_value":  null
+                                           },
+                        "subcooled_vapor_pressure":  {
+                                                         "value":  1.9326546407683054E-06,
+                                                         "unit":  "mmHg",
+                                                         "temperature_degC":  25,
+                                                         "pressure_pa":  0.00025766538201651203,
+                                                         "model":  "MPBPWIN",
+                                                         "experimental_value":  null
+                                                     },
+                        "log_kow":  {
+                                        "value":  4.9363003,
+                                        "unit":  "dimensionless",
+                                        "model":  "KOWWIN",
+                                        "experimental_value":  null
+                                    },
+                        "water_solubility_wskowwin":  {
+                                                          "value":  7.77248477935791,
+                                                          "unit":  "mg/L",
+                                                          "model":  "WSKOWWIN",
+                                                          "experimental_value":  null
+                                                      },
+                        "water_solubility_waternt":  {
+                                                         "value":  68.04792785644531,
+                                                         "unit":  "mg/L",
+                                                         "model":  "WATERNT",
+                                                         "experimental_value":  null
+                                                     },
+                        "henry_constant":  {
+                                               "value":  8.033759074654867E-11,
+                                               "unit":  "atm*m3/mol",
+                                               "temperature_degC":  25,
+                                               "method":  "Bond (selected; Group incomplete)",
+                                               "experimental_value":  null
+                                           },
+                        "log_koa":  {
+                                        "value":  13.419837951660156,
+                                        "unit":  "dimensionless",
+                                        "model":  "KOAWIN",
+                                        "experimental_value":  null
+                                    }
+                    },
+    "interpretation":  {
+                           "representative_water_solubility":  "No single value selected; both method-specific outputs preserved because WSKOWWIN and WATERNT differ.",
+                           "screening_level_prediction_only":  true,
+                           "salt_form":  "free base",
+                           "limitations":  "Experimental measurements are unavailable in the included evidence table; estimates are model predictions and require professional judgment. Predicted boiling/melting points are not synthesis temperatures.",
+                           "waternt_summary_display_note":  "The WATERNT summary tile displayed 7.77 mg/L, while the WATERNT result table and CSV export report 68.0479 mg/L. Method-specific exported value is retained; UI discrepancy noted."
+                       }
+}

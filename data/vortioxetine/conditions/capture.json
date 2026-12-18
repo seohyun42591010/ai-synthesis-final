@@ -1,0 +1,8 @@
+{
+  "reaction_sha256": "d6e9a2b592f3821662030de4294827674e8bb520b21b54e047dcabfad60a0561",
+  "source_sha256": "7168f3cf2625a4d73d9aa5df29fe90de071e4a98edea90ec18ee0bf973cd9e90",
+  "executions": {
+    "askcos": "ccf41c8f9b392fa05ae6985f41996da831bc6d86ed0c9e019f87a08093bd5e86",
+    "parrot": "a1c6f970e94a29e9dde3a7f7354b412c2bddc1404ed0c1d8bc45e346ce533ed7"
+  }
+}

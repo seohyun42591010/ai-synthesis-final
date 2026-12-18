@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "dataset_version": "1.0.0",
+  "kind": "literature_yields",
+  "target": "vortioxetine",
+  "verified_on": "2026-12-16",
+  "comparison_reference": {
+    "route_id": "az-1",
+    "step_id": "az-1-s1",
+    "reaction_smiles_forward": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "criterion": "정방향의 주요 반응물, 생성물 형태, 생성·소실 결합이 동일한지 대조한다. 같은 약물 또는 같은 결합 유형만으로 일치로 분류하지 않는다.",
+    "existing_literature_record": "example9.json"
+  },
+  "sources": {
+    "EP2981520B1": {
+      "kind": "primary_patent",
+      "title": "New process for the synthesis of 1-(2-((2,4-dimethylphenyl)thio)phenyl)piperazine",
+      "patent_number": "EP2981520B1",
+      "url": "https://patents.google.com/patent/EP2981520B1/en"
+    },
+    "WO2007144005A1": {
+      "kind": "primary_patent",
+      "title": "1-[2-(2,4-Dimethylphenylsulfanyl)-phenyl]piperazine as a compound with combined serotonin reuptake, 5-HT3 and 5-HT1A activity for the treatment of cognitive impairment",
+      "patent_number": "WO2007144005A1",
+      "url": "https://patents.google.com/patent/WO2007144005A1/en"
+    },
+    "WO2015155153A1": {
+      "kind": "primary_patent",
+      "title": "Synthesis of vortioxetine via (2,4-dimethylphenyl)(2-iodophenyl)sulfane intermediate",
+      "patent_number": "WO2015155153A1",
+      "url": "https://patents.google.com/patent/WO2015155153A1/en"
+    },
+    "WO2015079018A1": {
+      "kind": "primary_patent",
+      "title": "Synthesis of vortioxetine via (2-(piperazine-1-yl)phenyl)lithium intermediates",
+      "patent_number": "WO2015079018A1",
+      "url": "https://patents.google.com/patent/WO2015079018A1/en"
+    },
+    "WO2014191548A1": {
+      "kind": "primary_patent",
+      "title": "New process for the synthesis of 1-(2-((2,4-dimethylphenyl)thio)phenyl)piperazine",
+      "patent_number": "WO2014191548A1",
+      "url": "https://patents.google.com/patent/WO2014191548A1/en"
+    },
+    "PMC10780301": {
+      "kind": "review_article",
+      "title": "Synthetic Approaches to Piperazine-Containing Drugs Approved by FDA in the Period of 2011–2023",
+      "doi": "10.3390/molecules29010068",
+      "citation": "Romanelli et al., Molecules 29(1), 68",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10780301/"
+    }
+  },
+  "records": [
+    {
+      "id": "EP2981520B1-ex1",
+      "source_id": "EP2981520B1",
+      "locator": "Example 1 · Ia에서 III 분리",
+      "reactants": [
+        "1-플루오로-2-니트로벤젠 (Ia)",
+        "2,4-디메틸벤젠티올 (II)"
+      ],
+      "product": {
+        "name": "(2,4-디메틸페닐)(2-니트로페닐)설페인 (III)",
+        "form": "nitro_intermediate"
+      },
+      "reaction_type": "SNAr 아릴 C–S 결합 형성",
+      "yield_percent": 98,
+      "yield_scope": "single_step",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 209,
+      "reported_conditions": [
+        "K₂CO₃, 건조 DMF, 25 °C",
+        "Ia 첨가 2시간, 첨가 후 교반 30분"
+      ],
+      "source_observation": "물 첨가 후 석출시켜 여과·건조한 III 결정의 수율이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "티올은 공통이지만 플루오로니트로벤젠의 C–F가 치환되며 생성물은 니트로 중간체 III다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "EP2981520B1-ex3",
+      "source_id": "EP2981520B1",
+      "locator": "Example 3 · III에서 IV 분리",
+      "reactants": [
+        "(2,4-디메틸페닐)(2-니트로페닐)설페인 (III)"
+      ],
+      "product": {
+        "name": "2-[(2,4-디메틸페닐)티오]아닐린 (IV)",
+        "form": "neutral_aniline_intermediate"
+      },
+      "reaction_type": "니트로기에서 아미노기로 환원",
+      "yield_percent": 99,
+      "yield_scope": "single_step",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 8.85,
+      "reported_conditions": [
+        "Fe, AcOH, 30 °C, 16시간"
+      ],
+      "source_observation": "탄산수소나트륨 처리와 추출·농축 후 얻은 IV 오일의 수율이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "C–S가 이미 존재하며 니트로기가 환원된다. IV에는 피페라진 고리가 없다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "EP2981520B1-ex5-hcl",
+      "source_id": "EP2981520B1",
+      "locator": "Example 5 · 첫 번째 조작, IV에서 염산염 분리",
+      "reactants": [
+        "2-[(2,4-디메틸페닐)티오]아닐린 (IV)",
+        "비스(2-클로로에틸)아민 염산염"
+      ],
+      "product": {
+        "name": "보티옥세틴 염산염",
+        "form": "hydrochloride"
+      },
+      "reaction_type": "알킬화 및 고리화로 피페라진 고리 형성",
+      "yield_percent": 53,
+      "yield_scope": "single_step",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 3.87,
+      "reported_conditions": [
+        "디에틸렌글리콜 모노메틸 에터, 130 °C, 3일"
+      ],
+      "source_observation": "석출·세척·건조 후 얻은 고체는 보티옥세틴 염산염이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "기존 아릴 C–S를 유지하면서 피페라진을 조립하며 생성물도 염산염이다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "EP2981520B1-ex5-free",
+      "source_id": "EP2981520B1",
+      "locator": "Example 5 · 두 번째 조작, 분리한 염산염에서 V 회수",
+      "reactants": [
+        "보티옥세틴 염산염"
+      ],
+      "product": {
+        "name": "보티옥세틴 (V)",
+        "form": "free_base"
+      },
+      "reaction_type": "염산염의 염기 처리 및 유리염기 회수",
+      "yield_percent": 91,
+      "yield_scope": "salt_conversion",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 2.84,
+      "reported_conditions": [
+        "2-메틸테트라하이드로퓨란, 1 M NaOH 수용액, 실온, 1시간"
+      ],
+      "source_observation": "분리한 염산염 중 3.5 g을 사용한 별도 조작이다. 추출·농축 후 결정이 생겼다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "보티옥세틴 골격이 이미 형성된 염의 전환이다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "WO2007144005A1-ex19",
+      "source_id": "WO2007144005A1",
+      "locator": "Example 19 · 브로모 설페인 투입부터 푸마르산염 분리까지",
+      "reactants": [
+        "(2-브로모페닐)(2,4-디메틸페닐)설페인",
+        "N-Boc-피페라진"
+      ],
+      "product": {
+        "name": "보티옥세틴 푸마르산염",
+        "form": "fumarate"
+      },
+      "reaction_type": "Pd 촉매 Buchwald–Hartwig C–N 결합 형성, Boc 제거, 푸마르산염 형성",
+      "yield_percent": 66,
+      "yield_scope": "multistep_overall",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 9.3,
+      "reported_conditions": [
+        "커플링은 Pd₂(dba)₃, rac-BINAP, NaOtBu, 톨루엔, 80 °C, 15시간",
+        "Boc 제거는 MeOH 및 6 M HCl 수용액에서 환류 1시간",
+        "염기 처리 후 MeOH 중 푸마르산으로 염 분리"
+      ],
+      "source_observation": "특허가 브로모 설페인부터 푸마르산염까지의 수율로 명시했다. Boc 중간체에 기재된 NMR 순도 95%는 단계 수율과 구별한다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "C–S를 미리 갖춘 기질에 C–N을 형성하며 푸마르산염을 분리한다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "WO2015155153A1-ref-ex2",
+      "source_id": "WO2015155153A1",
+      "locator": "Reference Example 2 · Pd 촉매 조건에서 VII 회수",
+      "reactants": [
+        "(2,4-디메틸페닐)(2-아이오도페닐)설페인 (V)",
+        "피페라진"
+      ],
+      "product": {
+        "name": "보티옥세틴 (VII)",
+        "form": "free_base"
+      },
+      "reaction_type": "Pd 촉매 Buchwald–Hartwig C–N 결합 형성",
+      "yield_percent": 95,
+      "yield_scope": "single_step",
+      "yield_basis": "recovered_oil_after_evaporation",
+      "reported_product_mass_g": 1.41,
+      "reported_conditions": [
+        "Pd(dba)₂, rac-BINAP, NaOtBu, 건조·탈기 톨루엔",
+        "촉매 혼합물 실온 1시간, 기질 첨가 후 100 °C에서 24시간"
+      ],
+      "source_observation": "용매 제거 후 얻은 오일을 특허가 95%로 보고했다. 이 예에서 별도 크로마토그래피 정제나 정량 순도는 기재되지 않았다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "아릴 C–I 자리에서 C–N 결합을 만들며 아릴 C–S가 이미 존재한다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "WO2015079018A1-ex2",
+      "source_id": "WO2015079018A1",
+      "locator": "Example 2 · 브로모 기질에서 HBr 염 분리까지",
+      "reactants": [
+        "1-(2-브로모페닐)피페라진 (Ib)",
+        "1,2-비스(2,4-디메틸페닐)다이설페인 (IIIb)"
+      ],
+      "product": {
+        "name": "보티옥세틴 브로민화수소산염 (IVa·HBr)",
+        "form": "hydrobromide"
+      },
+      "reaction_type": "브로민–리튬 교환, C–S 결합 형성, HBr 염 형성",
+      "yield_percent": 70,
+      "yield_scope": "multistep_overall",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 0.78,
+      "reported_conditions": [
+        "건조 THF 중 s-BuLi 및 다이설페인, −78 °C에서 시작해 실온 17시간",
+        "아세트산 아이소프로필 중 48% HBr, 실온 1시간"
+      ],
+      "source_observation": "C–S 결합 형성 후 조생성물을 HBr 염으로 석출시킨 뒤 보고한 수율이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "브로모 기질과 다이설페인을 쓰고 HBr 염을 분리한다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "WO2014191548A1-ex9",
+      "source_id": "WO2014191548A1",
+      "locator": "Example 9 · VIIa에서 VIIIa 분리",
+      "reactants": [
+        "1-[(2-플루오로페닐)설피닐]-2,4-디메틸벤젠 (VIIa)",
+        "피페라진"
+      ],
+      "product": {
+        "name": "1-{2-[(2,4-디메틸페닐)설피닐]페닐}피페라진 (VIIIa)",
+        "form": "sulfoxide_intermediate"
+      },
+      "reaction_type": "SNAr 아릴 C–N 결합 형성",
+      "yield_percent": 71,
+      "yield_scope": "single_step",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 0.45,
+      "reported_conditions": [
+        "K₂CO₃, DMSO, 100 °C, 48시간"
+      ],
+      "source_observation": "분리된 백색 고체 VIIIa의 수율이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "플루오로 설폭사이드에서 C–N 결합을 만들며 생성물은 설폭사이드다."
+      },
+      "verification_status": "verified_primary"
+    },
+    {
+      "id": "WO2014191548A1-ex14",
+      "source_id": "WO2014191548A1",
+      "locator": "Example 14 · VIIIa 환원 및 염 경유 후 IX 회수",
+      "reactants": [
+        "1-{2-[(2,4-디메틸페닐)설피닐]페닐}피페라진 (VIIIa)"
+      ],
+      "product": {
+        "name": "보티옥세틴 (IX)",
+        "form": "free_base"
+      },
+      "reaction_type": "설폭사이드 환원 및 염산염을 거친 유리염기 분리",
+      "yield_percent": 64,
+      "yield_scope": "single_step",
+      "yield_basis": "isolated_product",
+      "reported_product_mass_g": 1.21,
+      "reported_conditions": [
+        "Mg, 요오드, MeOH, 실온, 19시간",
+        "HCl로 염 분리 후 EtOAc/0.5 M NaOH 수용액, 실온 1시간"
+      ],
+      "source_observation": "VIIIa부터 IX까지 설폭사이드 환원 1단계와 그 분리 조작을 포함한다. 예 9의 아릴 C–N 형성은 수율 범위 밖이다.",
+      "az_1": {
+        "same_reaction": false,
+        "reason": "이미 연결된 두 아릴기 사이의 황에서 산소를 제거한다."
+      },
+      "verification_status": "verified_primary"
+    }
+  ],
+  "review_checks": [
+    {
+      "review_source_id": "PMC10780301",
+      "locator": "§2.1, Scheme 3, 참고문헌 25",
+      "record_ids": [
+        "WO2007144005A1-ex19"
+      ],
+      "finding": "66%는 WO2007144005A1 Example 19의 푸마르산염 분리까지의 합산 수율이다."
+    },
+    {
+      "review_source_id": "PMC10780301",
+      "locator": "§2.1, Scheme 3, 참고문헌 26",
+      "record_ids": [
+        "WO2015155153A1-ref-ex2"
+      ],
+      "finding": "95%는 Pd 촉매 Reference Example 2에 해당한다. CuI/2-페닐페놀을 사용한 Example 7에는 수율 수치가 없으므로 Cu 조건의 수율로 채택하지 않았다."
+    },
+    {
+      "review_source_id": "PMC10780301",
+      "locator": "§2.1, Scheme 3, 참고문헌 27",
+      "record_ids": [
+        "EP2981520B1-ex5-hcl",
+        "EP2981520B1-ex5-free"
+      ],
+      "finding": "종설이 인용한 WO2014161976A1과 같은 특허 계열의 EP2981520B1에서 염산염과 유리염기의 수율을 각각 대조했다."
+    },
+    {
+      "review_source_id": "PMC10780301",
+      "locator": "§2.1, Scheme 3, 참고문헌 28",
+      "record_ids": [
+        "WO2015079018A1-ex2"
+      ],
+      "finding": "70%에 해당하는 실시예의 분리 생성물은 유리염기가 아니라 브로민화수소산염이다."
+    },
+    {
+      "review_source_id": "PMC10780301",
+      "locator": "§2.1, Scheme 3, 참고문헌 29",
+      "record_ids": [
+        "WO2014191548A1-ex9",
+        "WO2014191548A1-ex14"
+      ],
+      "finding": "종설의 45%는 예 9와 예 14의 수율을 곱해 반올림한 값과 일치한다. 1차 특허에서 직접 보고한 합산 수율로 확인하지 못해 45%는 채택하지 않았다."
+    }
+  ]
+}

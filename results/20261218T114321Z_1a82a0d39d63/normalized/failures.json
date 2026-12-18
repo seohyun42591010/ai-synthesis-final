@@ -1,0 +1,106 @@
+[
+  {
+    "model_id": "synthex",
+    "repo_url": "https://github.com/schwallergroup/synthex/tree/submission",
+    "commit_or_version": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd+dirty",
+    "checkpoint_id": "solar-pro4",
+    "checkpoint_sha256": null,
+    "config_hash": "cf7cfdf5da59063a738af8224f8164f00a70806f336455cfcfb13f479cbae5a4",
+    "input_hash": "f2dcfd7ebefae09e844efc8afcb10e688f3b1caa3f5a8482135b23e8fcc0a5d8",
+    "run_timestamp": "2026-12-16T10:02:21.394527+00:00",
+    "run_mode": "report_reproduce",
+    "source_execution_id": "380f92c7f40090bb",
+    "status": "failed",
+    "verified": true,
+    "elapsed_seconds": 74.400168,
+    "warnings": [
+      "[19:02:59] Explicit valence for atom # 6 H, 2, is greater than permitted",
+      "[19:03:01] Can't kekulize mol.  Unkekulized atoms: 1 2 3 19 20",
+      "[19:03:04] Can't kekulize mol.  Unkekulized atoms: 1 2 3 19 20",
+      "[19:03:05] Can't kekulize mol.  Unkekulized atoms: 1 2 3 19 20",
+      "오류 로그는 개인 경로를 제외한 발췌. 전략 문장은 경로 근거로 사용하지 않음."
+    ],
+    "error_stage": "routes",
+    "error_message": "every item in stage 'routes' failed; first failure was ValueError: Route Builder exhausted 10 proposals for step 3: ValueError: step S3: op map ids [4, 21] not in any frontier mol (frontier size 3)",
+    "error_type": "route_generation_failed",
+    "raw_output_paths": [
+      "data/vortioxetine/raw/synthex/manifest.json",
+      "data/vortioxetine/raw/synthex/input_validation.json",
+      "data/vortioxetine/raw/synthex/strategies.json",
+      "data/vortioxetine/raw/synthex/execution_summary.json",
+      "data/vortioxetine/raw/synthex/errors.txt"
+    ],
+    "file_hashes": {
+      "data/vortioxetine/raw/synthex/manifest.json": "8a2f526654bb4b3133b3c166087b4d1eb71907d114aee20ad8266be1380393c7",
+      "data/vortioxetine/raw/synthex/input_validation.json": "6cc0e0b0f1be6c462ff2e0c8cc01522862bba0e586123679d5dd55b85513f2ff",
+      "data/vortioxetine/raw/synthex/strategies.json": "4d2208f00e6868674dbe30aba316c421b8ce3652b18a07aea716049c1b7193b1",
+      "data/vortioxetine/raw/synthex/execution_summary.json": "d5dab32ea9f6d381a446b2947c1af0a1c15b0fbfe404d48d41a2a0f32c7a7769",
+      "data/vortioxetine/raw/synthex/errors.txt": "c8c52027158fe7435cfdc406e04068c04f528bc76b57c7e6ac89a4e3db7ad79c"
+    },
+    "settings": {
+      "config": {
+        "format_version": "synthex-config-1.0",
+        "profile": "manuscript",
+        "llm": {
+          "provider": "solar",
+          "model": "solar-pro4",
+          "use_vertex_ai": false,
+          "timeout_seconds": 600.0,
+          "max_attempts": 3,
+          "thinking_level": null
+        },
+        "agents": {
+          "strategy_count": 3,
+          "route_step_limit": 25,
+          "route_proposal_attempts": 10,
+          "edit_iteration_limit": 6,
+          "editor_turn_limit": 60,
+          "strategy_temperature": 0.1,
+          "route_temperature": 0.3,
+          "critic_temperature": 0.1,
+          "editor_temperature": 0.3,
+          "analyst_temperature": 0.3,
+          "strategy_thinking_level": null,
+          "route_thinking_level": "medium",
+          "critic_thinking_level": "medium",
+          "editor_thinking_level": "medium",
+          "analyst_thinking_level": null
+        },
+        "completion": {
+          "enabled": false,
+          "aizynthfinder_config": null,
+          "stocks": null,
+          "expansion_policies": null,
+          "filter_policies": null,
+          "budget": {
+            "max_transforms": 6,
+            "iteration_limit": 500,
+            "time_limit": 1200,
+            "return_first": true
+          }
+        },
+        "external_asset_manifest": null
+      },
+      "completed_stages": [
+        "strategies"
+      ],
+      "returncode": 2,
+      "category": "ValueError",
+      "dependencies": {
+        "synthex": "0.1.0",
+        "aizynthfinder": "4.4.1",
+        "google-genai": "1.75.0",
+        "pydantic": "2.13.4",
+        "rdkit": "2023.9.6"
+      }
+    },
+    "environment": {
+      "python": "3.11.9",
+      "source": "synthex-fixed/SUMMARY.md",
+      "runtime": "synthex/.venv"
+    },
+    "route_count": 0,
+    "solved_count": 0,
+    "condition_count": null
+  }
+]

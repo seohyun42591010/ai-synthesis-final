@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "models": {
+    "aizynthfinder": {
+      "files": {
+        "target.smi": {
+          "source": "aizynthfinder/course-results/vortioxetine/target.smi",
+          "sha256": "e43d009f7fb496dc7822029ca5335cefd07ab64a4c1f0c78142737a518eb604c"
+        },
+        "aizynth_routes.json": {
+          "source": "aizynthfinder/course-results/vortioxetine/aizynth_routes.json",
+          "sha256": "7168f3cf2625a4d73d9aa5df29fe90de071e4a98edea90ec18ee0bf973cd9e90"
+        },
+        "config-vortioxetine-test.yml": {
+          "source": "aizynthfinder/course-results/vortioxetine/config-vortioxetine-test.yml",
+          "sha256": "a0e2c05fea5605c8831821c5c84460e73f2ac6f0e5041b2893e4a1eab62981d2"
+        },
+        "asset-manifest.json": {
+          "source": "aizynthfinder/asset-manifest.json",
+          "sha256": "4b2d096e8979522075547fe486d628eeaf69e7843148e1f60b3558d677c9004c"
+        },
+        "run.log": {
+          "source": "aizynthfinder/course-results/vortioxetine/run.log",
+          "sha256": "24f0966df7d45e131cfc0031301da651de0ea1c54241a7ec80c4f66893f73060"
+        },
+        "SUMMARY.md": {
+          "source": "aizynthfinder/course-results/vortioxetine/SUMMARY.md",
+          "sha256": "f549812b4f5f54b9e648239ac04b3678ae15b59a143307bbe7d486406c6f9747"
+        }
+      },
+      "local_only": {},
+      "source_execution_id": "archive-7168f3cf2625a4d7",
+      "status": "success",
+      "python": "3.10.22",
+      "environment_source": "SUMMARY.md"
+    },
+    "synthex": {
+      "files": {
+        "manifest.json": {
+          "source": "aizynthfinder/course-results/vortioxetine/synthex-fixed/manifest.json",
+          "sha256": "8a2f526654bb4b3133b3c166087b4d1eb71907d114aee20ad8266be1380393c7"
+        },
+        "input_validation.json": {
+          "source": "aizynthfinder/course-results/vortioxetine/synthex-fixed/input_validation.json",
+          "sha256": "6cc0e0b0f1be6c462ff2e0c8cc01522862bba0e586123679d5dd55b85513f2ff"
+        },
+        "strategies.json": {
+          "source": "aizynthfinder/course-results/vortioxetine/synthex-fixed/strategies.json",
+          "sha256": "4d2208f00e6868674dbe30aba316c421b8ce3652b18a07aea716049c1b7193b1"
+        },
+        "execution_summary.json": {
+          "source": "aizynthfinder/course-results/vortioxetine/synthex-fixed/execution_summary.json",
+          "sha256": "d5dab32ea9f6d381a446b2947c1af0a1c15b0fbfe404d48d41a2a0f32c7a7769"
+        },
+        "errors.txt": {
+          "source": "aizynthfinder/course-results/vortioxetine/synthex-fixed/run.log",
+          "sha256": "c8c52027158fe7435cfdc406e04068c04f528bc76b57c7e6ac89a4e3db7ad79c",
+          "excerpt": true
+        }
+      },
+      "local_only": {
+        "aizynthfinder/course-results/vortioxetine/synthex-fixed/run.log": "ca081aac2cd5cfaab15f72645c956044d36c42590d94b072092e96d690815b3f",
+        "aizynthfinder/course-results/vortioxetine/synthex-fixed/SUMMARY.md": "7a76bad208fe13afca9406c20fb512db959867f55c65a088bb28a06d51f7e31e",
+        "aizynthfinder/course-results/vortioxetine/synthex-fixed/run_fixed.py": "4228ccaf757d3d148d3124380c1a63f356858a434f4f46650c437fa3703b5ff4"
+      },
+      "source_execution_id": "380f92c7f40090bb",
+      "status": "failed",
+      "python": "3.11.9",
+      "environment_source": "synthex-fixed/SUMMARY.md"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "application":"BIOVIA Discovery Studio Visualizer",
+  "version":"2025 Client 25.1.0",
+  "review_date_local":"2026-12-17 Asia/Seoul",
+  "structure_file":"vortioxetine_pm7_optimized.sdf",
+  "structure_provenance":"MOPAC 23.2.5 PM7 optimized conformer; no coordinate modifications in this review.",
+  "coordinates_crosscheck":{"SDF_vs_SD_atoms_and_elements_match":true,"maximum_coordinate_difference_angstrom":0.0,"DSV_readable_geometry":"DSV is SQLite format and contains no populated conformations/object coordinate record; the accompanying DSViewer .sd file was readable and matched the SDF exactly."},
+  "direct_measurements_source":"User-supplied Discovery Studio Visualizer 2025 screenshots, visually inspected; each screenshot shows the relevant green measurement overlay.",
+  "measurements":{"one_C-S_bond_angstrom":1.775,"C-S-C_degree":107.46,"C4-C5-S6-C7_degree":-128.94,"S6-N13_nonbonded_angstrom":3.102},
+  "image_validation":{"all_six_expected_png_files_present":true,"all_six_pngs_decoded_successfully":true,"measurements_visible_in_overlays":true,"images_modified_or_regenerated":false,"dimensions_pixels":{"ball_and_stick":[1730,555],"space_filling":[1730,555],"bond_distance":[1500,555],"bond_angle":[1500,555],"dihedral_angle":[1500,555],"nonbonded_distance":[1500,555]}},
+  "comparison":"Same SDF geometry was used for DS and RDKit; agreement is a program-to-coordinate cross-check, not experimental validation.",
+  "nonbonded_index_audit":"The former 2.91475 angstrom S6···N13 value actually used SDF one-based atom 5 (C5) via zero-based array index 4. Correct S6 (atom 6)···N13 distance is 3.102065 angstrom and matches the DS overlay to 0.001 angstrom rounding.",
+  "existing_images_preserved":["vortioxetine_pm7_optimized_ball_and_stick.png","vortioxetine_pm7_optimized_space_filling.png"]
+}

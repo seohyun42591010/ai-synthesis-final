@@ -1,0 +1,3 @@
+species,sdf_atom_1based,reaction_map,center_sasa_angstrom2,exposed_fraction,radial_unblocked_fraction,atoms_within_4_angstrom
+thiol,6,6,50.328314310508496,0.39111328125,0.39111328125,8
+aniline,2,7,4.540399054446951,0.03759765625,0.03759765625,18

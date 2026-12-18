@@ -1,0 +1,5 @@
+data/vortioxetine/raw/** -text
+data/vortioxetine/conditions/** -text
+data/vortioxetine/*.json -text
+data/vortioxetine/bonus/mopac/** -text
+synthesis_pipeline/adapters/askcos*.py text eol=lf

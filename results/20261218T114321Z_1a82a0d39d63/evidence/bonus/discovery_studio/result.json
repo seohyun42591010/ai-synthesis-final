@@ -1,0 +1,179 @@
+﻿{
+    "compound":  {
+                     "name":  "Vortioxetine free base",
+                     "pubchem_cid":  9966051,
+                     "smiles":  "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+                     "formula":  "C18H22N2S",
+                     "formal_charge":  0
+                 },
+    "structure":  {
+                      "file":  "vortioxetine_pm7_optimized.sdf",
+                      "atom_count":  43,
+                      "bond_count":  45,
+                      "coordinate_source":  "MOPAC 23.2.5 PM7 optimized.xyz, angstrom",
+                      "coordinate_change_in_this_review":  false,
+                      "coordinate_crosscheck":  {
+                                                    "files":  [
+                                                                  "vortioxetine_pm7_optimized.sdf",
+                                                                  "vortioxetine_pm7_optimized.sd"
+                                                              ],
+                                                    "atom_count_equal":  true,
+                                                    "element_order_equal":  true,
+                                                    "max_coordinate_delta_angstrom":  0.0
+                                                },
+                      "numbering":  "One-based SDF/Discovery Studio atom IDs: C5=atom 5, S6=atom 6, C7=atom 7, aryl-bound piperazine N13=atom 13, other N16=atom 16. RDKit zero-based indices equal one-based atom number minus one."
+                  },
+    "discovery_studio_direct":  {
+                                    "application":  "BIOVIA Discovery Studio Visualizer 2025 Client 25.1.0",
+                                    "evidence":  "User-supplied Discovery Studio Visualizer screenshots in this folder; overlays visually verified.",
+                                    "measurements":  {
+                                                         "C-S_bond_length":  {
+                                                                                 "value":  1.775,
+                                                                                 "unit":  "angstrom",
+                                                                                 "displayed_precision":  3,
+                                                                                 "scope":  "One of the two C-S bonds; the screenshot overlay does not show atom IDs to distinguish C5-S6 from S6-C7."
+                                                                             },
+                                                         "C-S-C_angle":  {
+                                                                             "atoms_one_based":  [
+                                                                                                     5,
+                                                                                                     6,
+                                                                                                     7
+                                                                                                 ],
+                                                                             "value":  107.46,
+                                                                             "unit":  "degree",
+                                                                             "displayed_precision":  2
+                                                                         },
+                                                         "dihedral":  {
+                                                                          "atoms_one_based":  [
+                                                                                                  4,
+                                                                                                  5,
+                                                                                                  6,
+                                                                                                  7
+                                                                                              ],
+                                                                          "value":  -128.94,
+                                                                          "unit":  "degree",
+                                                                          "displayed_precision":  2
+                                                                      },
+                                                         "S···N_nonbonded_distance":  {
+                                                                                          "atoms_one_based":  [
+                                                                                                                  6,
+                                                                                                                  13
+                                                                                                              ],
+                                                                                          "value":  3.102,
+                                                                                          "unit":  "angstrom",
+                                                                                          "displayed_precision":  3
+                                                                                      }
+                                                     },
+                                    "images":  [
+                                                   "vortioxetine_pm7_optimized_bond_distance.png",
+                                                   "vortioxetine_pm7_optimized_bond_angle.png",
+                                                   "vortioxetine_pm7_optimized_dihedral_angle.png",
+                                                   "vortioxetine_pm7_optimized_nonbonded_distance.png"
+                                               ],
+                                    "note":  "GUI measurement of one C-S bond only; the second C-S distance remains an external coordinate-derived value."
+                                },
+    "external_rdkit_calculations":  {
+                                        "source":  "Previously calculated from the same existing SDF conformer; retained, not rerun in this review except requested S···N index audit.",
+                                        "C_S_bond_distances_angstrom":  {
+                                                                            "C5-S6":  1.774693,
+                                                                            "S6-C7":  1.773432
+                                                                        },
+                                        "C_S_C_angle_degrees":  107.4616,
+                                        "dihedrals_degrees":  {
+                                                                  "C4-C5-S6-C7":  -128.9353,
+                                                                  "C5-S6-C7-C8":  -139.9856
+                                                              },
+                                        "S_to_nitrogen_distances_angstrom":  {
+                                                                                 "S6···N13_aryl_bound":  3.102065,
+                                                                                 "S6···N16_other_piperazine_N":  5.548433
+                                                                             },
+                                        "aromatic_ring_plane_angle_degrees":  70.2812,
+                                        "aromatic_ring_atoms_one_based":  [
+                                                                              [
+                                                                                  2,
+                                                                                  21,
+                                                                                  19,
+                                                                                  5,
+                                                                                  4,
+                                                                                  3
+                                                                              ],
+                                                                              [
+                                                                                  8,
+                                                                                  9,
+                                                                                  10,
+                                                                                  11,
+                                                                                  12,
+                                                                                  7
+                                                                              ]
+                                                                          ],
+                                        "molecular_volume":  {
+                                                                 "value":  288.0,
+                                                                 "unit":  "angstrom^3",
+                                                                 "method":  "RDKit ComputeMolVolume; explicit H included; grid spacing 0.20 angstrom; box margin 2.0 angstrom"
+                                                             },
+                                        "sasa":  {
+                                                     "value":  513.294,
+                                                     "unit":  "angstrom^2",
+                                                     "method":  "RDKit rdFreeSASA CalcSASA; explicit H included; Bondi radii C 1.70, N 1.55, S 1.80, H 1.20 angstrom"
+                                                 },
+                                        "vdw_contact_analysis":  {
+                                                                     "radii_angstrom":  {
+                                                                                            "C":  1.70,
+                                                                                            "N":  1.55,
+                                                                                            "S":  1.80,
+                                                                                            "H":  1.20
+                                                                                        },
+                                                                     "pairs_excluding_1_2_and_1_3_bonded_atoms":  [
+                                                                                                                      {
+                                                                                                                          "atoms_one_based":  [
+                                                                                                                                                  5,
+                                                                                                                                                  13
+                                                                                                                                              ],
+                                                                                                                          "elements":  [
+                                                                                                                                           "C",
+                                                                                                                                           "N"
+                                                                                                                                       ],
+                                                                                                                          "distance_angstrom":  2.91475,
+                                                                                                                          "radii_sum_angstrom":  3.25,
+                                                                                                                          "distance_minus_sum_angstrom":  -0.33525,
+                                                                                                                          "note":  "This is the historical 2.9148 angstrom value; originally mislabeled S6···N13 due to using zero-based coordinate index 4 (one-based atom 5, C5) as sulfur."
+                                                                                                                      },
+                                                                                                                      {
+                                                                                                                          "atoms_one_based":  [
+                                                                                                                                                  6,
+                                                                                                                                                  13
+                                                                                                                                              ],
+                                                                                                                          "elements":  [
+                                                                                                                                           "S",
+                                                                                                                                           "N"
+                                                                                                                                       ],
+                                                                                                                          "distance_angstrom":  3.102065,
+                                                                                                                          "radii_sum_angstrom":  3.35,
+                                                                                                                          "distance_minus_sum_angstrom":  -0.247935
+                                                                                                                      },
+                                                                                                                      {
+                                                                                                                          "atoms_one_based":  [
+                                                                                                                                                  13,
+                                                                                                                                                  30
+                                                                                                                                              ],
+                                                                                                                          "elements":  [
+                                                                                                                                           "N",
+                                                                                                                                           "H"
+                                                                                                                                       ],
+                                                                                                                          "distance_angstrom":  2.7365,
+                                                                                                                          "radii_sum_angstrom":  2.75,
+                                                                                                                          "distance_minus_sum_angstrom":  -0.0135
+                                                                                                                      }
+                                                                                                                  ]
+                                                                 }
+                                    },
+    "comparison":  {
+                       "same_geometry_source":  true,
+                       "experimental_validation":  false,
+                       "C_S_bond_length_comparison":  "DS 1.775 angstrom agrees with both RDKit bonds when rounded to 3 decimals; only one bond was measured in DS.",
+                       "angle_comparison":  "DS 107.46 degrees agrees with RDKit 107.4616 degrees at displayed precision.",
+                       "dihedral_comparison":  "DS -128.94 degrees agrees with RDKit -128.9353 degrees at displayed precision.",
+                       "nonbonded_discrepancy":  "Resolved as atom-index labeling error in the previous RDKit record, not a coordinate or unit discrepancy. SDF/SD atom order and coordinates match exactly. DS overlay 3.102 angstrom corresponds to S6···N13. The older 2.91475 angstrom value is C5···N13."
+                   },
+    "interpretation":  "The Ball-and-Stick and space-filling images show one PM7-optimized product conformer with non-coplanar aromatic rings and a close intramolecular S···N approach. Bondi-radius overlap is a geometric hard-sphere comparison only. These static product-conformer data do not establish reaction steric hindrance, transition states, activation energy, reaction success, or yield. DS and RDKit use the same geometry and therefore are a computational cross-check, not independent experimental validation."
+}

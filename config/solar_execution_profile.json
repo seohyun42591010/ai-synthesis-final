@@ -1,0 +1,63 @@
+{
+  "profile_version": "1.0.0",
+  "harness": "opencode2",
+  "opencode_version_observed": "v0.0.0-beta-17823",
+  "project_config": ".opencode/opencode.json",
+  "config_precedence_observed": [
+    "project .opencode/opencode.json (higher project precedence)",
+    "project-root opencode.json (removed as redundant duplicate)",
+    "user C:/Users/DS/.config/opencode (user scope; exact generated file name omitted from portable records)",
+    "OpenCode built-in model catalog"
+  ],
+  "provider": "upstage (authenticated execution); factchat retained as comparison route",
+  "gateway": "configured by the user-level OpenCode profile; credential omitted",
+  "models": {
+    "solar_pro4": {
+      "model_id": "upstage/solar-pro4",
+      "context_limit": 524288,
+      "output_limit": 131072,
+      "reasoning_effort_requested": "max",
+      "request_field": "reasoning_effort",
+      "opencode_config_field": "options.reasoningEffort"
+    },
+    "solar_mini_4_5": {
+      "model_id": "upstage/solar-mini-4-5",
+      "context_limit": null,
+      "output_limit": null,
+      "reasoning_effort_requested": "max",
+      "availability": "catalog entry observed via `opencode models`; no configured provider route or authenticated request verified. User-level factchat profile separately exposes solar-mini4 named Solar Mini 4."
+    }
+  },
+  "applied_configuration": {
+    "config_file": ".opencode/opencode.json",
+    "resolved_default_model": "upstage/solar-pro4",
+    "requested_context_limit": 524288,
+    "requested_output_limit": 131072,
+    "requested_reasoning_effort": "max",
+    "api_payload_observed": false,
+    "response_behavior_observed": "reasoning content present; 37 reasoning tokens"
+  },
+  "verification": {
+    "configuration_loaded": true,
+    "api_request_reasoning_field_verified": "equivalent_behavior_verified; raw request body unavailable",
+    "live_api_probe": true,
+    "probe_command": "factchat: opencode run --standalone --model factchat/solar-pro4 --format json; upstage: opencode run --standalone --model upstage/solar-pro4 --format json",
+    "probe_result": "factchat route: provider.auth HTTP 401. Upstage project route: successful OK response with reasoning content and 37 reasoning tokens in sanitized export.",
+    "reason": "The factchat gateway request reached the endpoint but failed authentication. The authenticated Upstage route executed with the project model configuration; OpenCode's provider adapter and the response usage confirm reasoning behavior, while the raw HTTP request body is not exposed.",
+    "token_usage_observed": true,
+    "successful_probe": {"provider": "upstage", "model_id": "upstage/solar-pro4", "variant": null, "input_tokens": 3621, "output_tokens": 3, "reasoning_tokens": 37, "response": "OK", "export_session": "sanitized OpenCode export; session ID omitted"},
+    "automatic_compaction_setting_observed": false,
+    "historical_report_record": {
+      "source": "results/20261217T114554Z_75a20a83be73/run_manifest.json",
+      "model_id": "synthex",
+      "provider": "solar",
+      "model": "solar-pro4",
+      "thinking_level": null,
+      "route_thinking_level": "medium",
+      "context_limit": null,
+      "output_limit": null,
+      "interpretation": "Historical settings identify the model and selected thinking levels only; they do not establish OpenCode context/output limits or a past reasoning level."
+    }
+  },
+  "secrets": "No API key, password, or token is stored in this file."
+}

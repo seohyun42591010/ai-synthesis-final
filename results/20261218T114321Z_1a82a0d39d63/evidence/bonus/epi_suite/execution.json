@@ -1,0 +1,30 @@
+﻿{
+    "execution_timestamp_local":  "2026-12-17 15:52:09 +09:00",
+    "platform":  "Windows desktop; Google Chrome UI",
+    "installed_epi_suite_4_11":  false,
+    "application":  "EPA EPI Suite Web Beta",
+    "application_version":  "1.1.0",
+    "official_url":  "https://episuite.dev/",
+    "input_mode":  "raw SMILES (no experimental data)",
+    "first_run":  {
+                      "status":  "success",
+                      "export":  "EpiSuite_Results_20261217_155052.csv",
+                      "saved_as":  "raw_output.txt"
+                  },
+    "second_run":  {
+                       "status":  "success; exact numerical agreement for key outputs",
+                       "export":  "EpiSuite_Results_20261217_155217.csv",
+                       "saved_as":  "repeat_output.csv",
+                       "key_numeric_fields_match":  true
+                   },
+    "preserved_project_artifacts":  true,
+    "prohibited_actions_respected":  [
+                                         "No MOPAC rerun",
+                                         "No AI model inference",
+                                         "No report_context.json edit",
+                                         "No report edit",
+                                         "No Skill edit",
+                                         "No Solar Pro4",
+                                         "No GitHub upload"
+                                     ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "EP2894154A1-Example9",
+  "kind": "literature",
+  "url": "https://patents.google.com/patent/EP2894154A1/en",
+  "location": "Example 9, Scheme 3 설명",
+  "description": "IVa를 아세트산·물에서 NaNO₂로 저온 디아조화하고 VI를 가해 후속 C–S 결합 형성으로 VIIa 유리염기를 얻었다. 특허는 이 변환을 Sandmeyer 반응으로 설명한다.",
+  "temperatures_celsius": [
+    5,
+    70
+  ],
+  "workup": "아세트산에틸은 추출 단계에 기재됨.",
+  "boundary": "문헌 절차의 온도·시간·시약을 모델 예측에 대입하지 않는다."
+}

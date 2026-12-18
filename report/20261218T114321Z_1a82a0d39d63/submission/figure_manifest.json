@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "original_image_count": 14,
+  "generated_image_count": 3,
+  "total_image_count": 17,
+  "caption_count": 17,
+  "images": [
+    {
+      "id": "thiol",
+      "figure_number": 5,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/thiol.png",
+      "source_sha256": "4694b625f1a4c814bf4b1cc44590958274190bf2a106737d0b45186573fa70ff",
+      "original_size": [
+        1320,
+        960
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        1320,
+        960
+      ],
+      "derived_path": "derived_images/thiol.png",
+      "derived_sha256": "8e332f3723ae3e3e78fa60996e509ba663997e8d30fd0396062b7c3f4fddfccc",
+      "derived_size": [
+        1320,
+        960
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "aniline",
+      "figure_number": 6,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/aniline.png",
+      "source_sha256": "54166ea7fab6a2b2baa9e7de03cc693b99db55984907408fd63068840457cf8a",
+      "original_size": [
+        1680,
+        960
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        1680,
+        960
+      ],
+      "derived_path": "derived_images/aniline.png",
+      "derived_sha256": "084caaacb676d3acac54f7c95e89e2f8bca35f560aaa98f01564b2d4508007ec",
+      "derived_size": [
+        1680,
+        960
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "vortioxetine",
+      "figure_number": 1,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/vortioxetine.png",
+      "source_sha256": "65f1f30ccd0e196dcf70f13563ac85d421ed07544529199d6b4a9d21ad1eff92",
+      "original_size": [
+        2400,
+        960
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        2400,
+        960
+      ],
+      "derived_path": "derived_images/vortioxetine.png",
+      "derived_sha256": "a5e1730574d8b5b7511a32c89383dcd1bf2fb9cfb623ef684bddc3ad9e006970",
+      "derived_size": [
+        2400,
+        960
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "forward_route",
+      "figure_number": 2,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/forward_route.png",
+      "source_sha256": "21162774712bda325d26c42bfee0314145c16ea054af7d0dd92de084cfc20221",
+      "original_size": [
+        3500,
+        970
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        3500,
+        970
+      ],
+      "derived_path": "derived_images/forward_route.png",
+      "derived_sha256": "62f1fca21109f4574a9ba2c5ba12fc8976245a7242a7d350a1a607ba7612d68e",
+      "derived_size": [
+        3500,
+        970
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_ball_and_stick",
+      "figure_number": 8,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_ball_and_stick.png",
+      "source_sha256": "178592ab0f4dc0c1ee1706ea7581c7a046f31b0f6343e973533881f1ac47eee0",
+      "original_size": [
+        1730,
+        555
+      ],
+      "crop_box_pixels": [
+        649,
+        87,
+        1075,
+        463
+      ],
+      "derived_path": "derived_images/ds_ball_and_stick.png",
+      "derived_sha256": "e7efa4d717bf4c55e96bef8de688e3db5e988a5a1357b7b01df4968415f9dc61",
+      "derived_size": [
+        426,
+        376
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_space_filling",
+      "figure_number": 9,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_space_filling.png",
+      "source_sha256": "980e6b3e89eb358156acdceef57e0c18c670d3be9c7296da92f4b45f1e3b52a7",
+      "original_size": [
+        1730,
+        555
+      ],
+      "crop_box_pixels": [
+        620,
+        59,
+        1103,
+        499
+      ],
+      "derived_path": "derived_images/ds_space_filling.png",
+      "derived_sha256": "c388bb2d12151a9561da1389743a87f89256e99da7e06a12ec53ddb612439e35",
+      "derived_size": [
+        483,
+        440
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_bond_distance",
+      "figure_number": 10,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_bond_distance.png",
+      "source_sha256": "23d63f027f60f9329357732c1081527eb92647e2ad379865deaba919a7f0d197",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        557,
+        31,
+        1035,
+        552
+      ],
+      "derived_path": "derived_images/ds_bond_distance.png",
+      "derived_sha256": "7a6cf5b90f1f4faff4977d501c9fcfdde4ee6d2b421c8810c362dc96eaccd0a5",
+      "derived_size": [
+        478,
+        521
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_bond_angle",
+      "figure_number": 11,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_bond_angle.png",
+      "source_sha256": "3604489f8e489904e25c35763fa7f5752dde6c1e54c7b64270648ff97b3c1b41",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        528,
+        27,
+        1028,
+        486
+      ],
+      "derived_path": "derived_images/ds_bond_angle.png",
+      "derived_sha256": "1696bfb4595fe9fc41d9ffe072755ae0367d0b78087e30aeddaef1e4486e80cc",
+      "derived_size": [
+        500,
+        459
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_dihedral_angle",
+      "figure_number": 12,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_dihedral_angle.png",
+      "source_sha256": "3a2bbc08f47e522370721530b2933a4ec79a3eca7307601fa5acb699a06f23aa",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        368,
+        5,
+        1027,
+        545
+      ],
+      "derived_path": "derived_images/ds_dihedral_angle.png",
+      "derived_sha256": "2f4b3ccf258c1709d68c3de9045f84ffe082068a3c4cf47555a1a3490987a5d9",
+      "derived_size": [
+        659,
+        540
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_nonbonded_distance",
+      "figure_number": 13,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/vortioxetine_pm7_optimized_nonbonded_distance.png",
+      "source_sha256": "fe7224d2a6bbe4833feb48b2f9a2b97be06f8c4dd6099c21431f9e17c6d3b9e0",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        502,
+        0,
+        965,
+        524
+      ],
+      "derived_path": "derived_images/ds_nonbonded_distance.png",
+      "derived_sha256": "ea14b019cfa40dc8bf50028a7aca4e161c199506c13c3e93f438699642863cf6",
+      "derived_size": [
+        463,
+        524
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_rf_thiol_ball_and_stick",
+      "figure_number": 14,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/reaction_feasibility/thiol_ball_and_stick.png",
+      "source_sha256": "f198b396a1b09287451603583fbe50518a37cbc210dd36fa0b408df3df403a1b",
+      "original_size": [
+        938,
+        555
+      ],
+      "crop_box_pixels": [
+        280,
+        125,
+        658,
+        427
+      ],
+      "derived_path": "derived_images/ds_rf_thiol_ball_and_stick.png",
+      "derived_sha256": "5359290426c5b6dce508e12a603b50ed7b3fa7af8179896c82a74ffad15c748f",
+      "derived_size": [
+        378,
+        302
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_rf_thiol_cpk",
+      "figure_number": 15,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/reaction_feasibility/thiol_cpk.png",
+      "source_sha256": "8e1408dd8a94e290cba811cbd52b14995d9ce10eb12dbf5a19d2c9040ffd7c39",
+      "original_size": [
+        938,
+        555
+      ],
+      "crop_box_pixels": [
+        247,
+        90,
+        698,
+        461
+      ],
+      "derived_path": "derived_images/ds_rf_thiol_cpk.png",
+      "derived_sha256": "612553529c1a8d9ea928c867837c2bc1d991151190a62442f92315470462aa25",
+      "derived_size": [
+        451,
+        371
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_rf_aniline_ball_and_stick",
+      "figure_number": 16,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/reaction_feasibility/aniline_ball_and_stick.png",
+      "source_sha256": "c45595ba311acef2832aaf472667ec9531143fe688eb106f204c211bc36ef3f5",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        395,
+        42,
+        1013,
+        555
+      ],
+      "derived_path": "derived_images/ds_rf_aniline_ball_and_stick.png",
+      "derived_sha256": "b03c596259abe6a04ec14527c37129956d13c17f874cde730fc3d6f3c126a074",
+      "derived_size": [
+        618,
+        513
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "ds_rf_aniline_cpk",
+      "figure_number": 17,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/evidence/bonus/discovery_studio/reaction_feasibility/aniline_cpk.png",
+      "source_sha256": "b3aeae191825963b539897602c451afd02affe6db0194361a1fa63149f170ad4",
+      "original_size": [
+        1500,
+        555
+      ],
+      "crop_box_pixels": [
+        425,
+        48,
+        1001,
+        541
+      ],
+      "derived_path": "derived_images/ds_rf_aniline_cpk.png",
+      "derived_sha256": "c67b479d2f1f7c1d117803ac5fffa917044fa5293f52f2f15f7bc237d1104724",
+      "derived_size": [
+        576,
+        493
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "route_comparison",
+      "figure_number": 4,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/route_comparison.png",
+      "source_sha256": "2f15c94343441826cec3b7c8b82fbd9b0b10d8e628a5b69101408eb515b8f5fb",
+      "original_size": [
+        3200,
+        1760
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        3200,
+        1760
+      ],
+      "derived_path": "derived_images/route_comparison.png",
+      "derived_sha256": "e32927b497360f6302e64a2e6ecaaeef9b75a1d3f9ad722ad0b32f7160345891",
+      "derived_size": [
+        3200,
+        1760
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "bond_changes",
+      "figure_number": 3,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/bond_changes.png",
+      "source_sha256": "b499d983de707685ecf3b5c2f00f0539d7340e74333d3df6e71ba4fefe5d600c",
+      "original_size": [
+        3000,
+        2450
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        3000,
+        2450
+      ],
+      "derived_path": "derived_images/bond_changes.png",
+      "derived_sha256": "f0fe83a5c36bfb866114bf511ab63f61289da9aaad8151b2650e2aea29c5c945",
+      "derived_size": [
+        3000,
+        2450
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    },
+    {
+      "id": "conditions_yield",
+      "figure_number": 7,
+      "source_path": "C:/Users/DS/organic/ai-synthesis-final/results/20261218T114321Z_1a82a0d39d63/figures/conditions_yield.png",
+      "source_sha256": "ed9d331f1487b33e05aa3d26e99c16b88a3c56ab9dd3cddb4b02635d55aeaee9",
+      "original_size": [
+        2800,
+        1050
+      ],
+      "crop_box_pixels": [
+        0,
+        0,
+        2800,
+        1050
+      ],
+      "derived_path": "derived_images/conditions_yield.png",
+      "derived_sha256": "28e7f9ac839fb3aa5fb108454dd2dac7fadf3fa8e98c714b7106f9d8f4f05bdf",
+      "derived_size": [
+        2800,
+        1050
+      ],
+      "docx_embedding": "original PNG with equivalent OOXML viewport",
+      "pixels_preserved": true
+    }
+  ],
+  "pairing_policy": [
+    [
+      "thiol",
+      "aniline"
+    ],
+    [
+      "ds_bond_distance",
+      "ds_bond_angle"
+    ],
+    [
+      "ds_dihedral_angle",
+      "ds_nonbonded_distance"
+    ],
+    [
+      "ds_ball_and_stick",
+      "ds_space_filling"
+    ],
+    [
+      "ds_rf_thiol_ball_and_stick",
+      "ds_rf_thiol_cpk"
+    ],
+    [
+      "ds_rf_aniline_ball_and_stick",
+      "ds_rf_aniline_cpk"
+    ]
+  ],
+  "note": "Each panel retains an independent figure number; groups are layout containers."
+}
